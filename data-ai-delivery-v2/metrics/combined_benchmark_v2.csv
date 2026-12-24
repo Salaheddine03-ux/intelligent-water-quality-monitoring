@@ -1,0 +1,2 @@
+models_count,total_model_size_kib,mean_latency_ms,median_latency_ms,p95_latency_ms,p99_latency_ms,process_ram_mib,cpu_pct_one_core,readings_per_second
+3,345.9375,12.360449599999999,11.92365,20.995069999999995,30.739378999999996,205.36328125,158.32392719802968,80.86776808199441

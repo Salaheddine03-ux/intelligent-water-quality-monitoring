@@ -1,0 +1,1249 @@
+zone,station,date,sample_no,temperature,ph,salinity,turbidity,do_mg_l,nitrate,tin,orthophosphate,nitrate_censored,tin_censored,orthophosphate_censored,year
+Eastern Buffer,EM1,2015-01-02,1,17.6,7.9,32.0,5.2,7.8,0.06,0.11,0.006,False,False,False,2015
+Eastern Buffer,EM2,2015-01-02,1,17.7,7.9,31.9,4.4,7.8,0.08,0.14,0.005,False,False,False,2015
+Junk Bay,JM4,2015-01-02,1,17.6,7.9,32.0,4.3,8.1,0.045,0.09,0.005,False,False,False,2015
+Victoria Harbour,VM1,2015-01-05,1,17.7,7.7,31.8,6.9,6.0,0.11,0.19,0.006,False,False,False,2015
+Victoria Harbour,VM2,2015-01-05,1,17.7,7.8,31.7,5.1,7.0,0.14,0.26,0.014,False,False,False,2015
+Victoria Harbour,VM4,2015-01-05,1,17.8,7.8,31.7,6.0,6.7,0.13,0.26,0.01,False,False,False,2015
+Victoria Harbour,VM5,2015-01-05,1,17.9,7.8,31.6,6.0,6.2,0.14,0.38,0.035,False,False,False,2015
+Western Buffer,WM2,2015-01-07,1,18.1,7.9,31.8,8.4,7.0,0.089,0.24,0.006,False,False,False,2015
+Southern,SM9,2015-01-08,1,18.2,7.9,31.8,3.8,7.5,0.091,0.27,0.017,False,False,False,2015
+Southern,SM6,2015-01-09,1,17.6,7.9,31.7,5.8,5.8,0.1,0.13,0.008,False,False,False,2015
+North Western,NM3,2015-01-12,1,17.9,7.8,31.3,8.2,6.9,0.13,0.43,0.028,False,False,False,2015
+Mirs Bay,MM15,2015-01-16,1,17.1,8.1,31.7,0.9,7.9,0.13,0.17,0.009,False,False,False,2015
+Deep Bay,DM3,2015-01-19,1,17.2,7.7,27.9,7.1,7.2,0.51,0.91,0.069,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-01-21,1,17.3,8.1,31.5,4.0,5.5,0.016,0.1,0.005,False,False,False,2015
+Port Shelter,PM7,2015-01-22,1,17.0,8.0,31.8,5.0,8.3,0.05,0.08,0.005,False,False,False,2015
+Eastern Buffer,EM1,2015-02-02,1,16.8,7.8,31.9,1.6,7.6,0.11,0.15,0.011,False,False,False,2015
+Eastern Buffer,EM2,2015-02-02,1,16.7,7.9,31.8,0.7,6.6,0.097,0.13,0.008,False,False,False,2015
+Junk Bay,JM4,2015-02-02,1,16.8,7.8,31.9,1.2,7.8,0.11,0.15,0.012,False,False,False,2015
+Port Shelter,PM7,2015-02-04,1,17.3,7.8,31.8,0.9,7.7,0.043,0.08,0.007,False,False,False,2015
+Western Buffer,WM2,2015-02-05,1,16.9,7.7,31.7,2.0,7.2,0.11,0.23,0.016,False,False,False,2015
+Victoria Harbour,VM1,2015-02-06,1,16.6,7.7,31.8,1.5,7.1,0.13,0.21,0.019,False,False,False,2015
+Victoria Harbour,VM2,2015-02-06,1,16.6,7.7,31.8,1.6,7.1,0.13,0.21,0.021,False,False,False,2015
+Victoria Harbour,VM4,2015-02-06,1,16.6,7.8,31.8,2.0,6.9,0.13,0.23,0.024,False,False,False,2015
+Victoria Harbour,VM5,2015-02-06,1,16.8,7.7,31.5,3.0,6.3,0.15,0.32,0.037,False,False,False,2015
+Deep Bay,DM3,2015-02-07,1,16.5,7.6,26.0,10.1,6.1,0.73,1.13,0.071,False,False,False,2015
+North Western,NM3,2015-02-09,1,17.0,7.7,30.7,3.1,7.3,0.24,0.43,0.013,False,False,False,2015
+Southern,SM9,2015-02-11,1,17.2,7.9,31.5,1.7,9.2,0.13,0.24,0.009,False,False,False,2015
+Mirs Bay,MM15,2015-02-12,1,16.0,7.9,31.7,1.5,7.6,0.095,0.12,0.006,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-02-23,1,18.8,8.2,31.3,1.3,6.9,0.001,0.01,0.004,True,False,False,2015
+Southern,SM6,2015-02-25,1,18.3,7.9,31.5,1.1,7.4,0.14,0.27,0.016,False,False,False,2015
+Eastern Buffer,EM1,2015-03-02,1,18.0,7.8,32.7,1.4,7.2,0.049,0.08,0.008,False,False,False,2015
+Eastern Buffer,EM2,2015-03-02,1,18.0,7.8,32.7,0.7,7.4,0.044,0.08,0.007,False,False,False,2015
+Junk Bay,JM4,2015-03-02,1,18.0,7.8,32.7,0.9,5.3,0.045,0.08,0.007,False,False,False,2015
+Deep Bay,DM3,2015-03-05,1,19.2,7.6,26.0,8.2,6.6,0.84,1.16,0.061,False,False,False,2015
+Victoria Harbour,VM1,2015-03-06,1,18.2,7.7,32.9,1.5,5.9,0.052,0.1,0.008,False,False,False,2015
+Victoria Harbour,VM2,2015-03-06,1,18.2,7.8,32.9,1.5,7.0,0.053,0.1,0.006,False,False,False,2015
+Victoria Harbour,VM4,2015-03-06,1,18.1,7.8,32.7,1.9,6.3,0.066,0.15,0.014,False,False,False,2015
+Victoria Harbour,VM5,2015-03-06,1,18.1,7.8,32.6,2.2,6.4,0.074,0.18,0.009,False,False,False,2015
+North Western,NM3,2015-03-11,1,18.9,7.7,30.4,4.7,6.5,0.3,0.51,0.024,False,False,False,2015
+Southern,SM9,2015-03-12,1,18.3,7.8,32.1,1.5,7.0,0.14,0.33,0.021,False,False,False,2015
+Port Shelter,PM7,2015-03-13,1,17.7,7.8,32.4,0.6,7.5,0.058,0.1,0.005,False,False,False,2015
+Mirs Bay,MM15,2015-03-16,1,17.9,7.9,32.7,0.6,7.2,0.049,0.08,0.006,False,False,False,2015
+Southern,SM6,2015-03-18,1,18.9,7.9,32.8,0.7,7.8,0.027,0.07,0.005,False,False,False,2015
+Western Buffer,WM2,2015-03-20,1,20.4,7.8,30.6,1.8,6.4,0.3,0.51,0.017,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-03-23,1,21.2,8.4,30.9,1.4,6.9,0.001,0.04,0.004,True,False,False,2015
+Eastern Buffer,EM1,2015-04-09,1,21.8,7.8,33.4,1.1,6.9,0.02,0.07,0.008,False,False,False,2015
+Eastern Buffer,EM2,2015-04-09,1,21.8,7.8,33.4,1.4,7.0,0.013,0.05,0.007,False,False,False,2015
+Junk Bay,JM4,2015-04-09,1,21.7,7.8,33.4,1.1,7.0,0.023,0.07,0.006,False,False,False,2015
+Victoria Harbour,VM1,2015-04-10,1,21.6,7.7,33.2,2.3,6.0,0.11,0.26,0.005,False,False,False,2015
+Victoria Harbour,VM2,2015-04-10,1,21.6,7.8,33.3,2.4,6.3,0.079,0.18,0.011,False,False,False,2015
+Victoria Harbour,VM4,2015-04-10,1,21.6,7.7,33.2,2.5,5.9,0.14,0.36,0.007,False,False,False,2015
+Victoria Harbour,VM5,2015-04-10,1,21.6,7.7,32.9,4.5,5.2,0.066,0.15,0.005,False,False,False,2015
+Southern,SM6,2015-04-13,1,22.4,7.8,33.0,1.5,6.6,0.09,0.18,0.009,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-04-15,1,23.1,8.0,31.0,1.9,6.9,0.001,0.02,0.004,True,False,False,2015
+Mirs Bay,MM15,2015-04-16,1,22.1,8.0,33.6,0.9,7.5,0.001,0.02,0.005,True,False,False,2015
+Western Buffer,WM2,2015-04-17,1,22.7,7.8,32.1,1.5,6.6,0.16,0.27,0.005,False,False,False,2015
+North Western,NM3,2015-04-20,1,23.5,7.8,29.4,4.4,6.2,0.38,0.54,0.017,False,False,False,2015
+Southern,SM9,2015-04-22,1,23.2,7.8,31.4,2.8,5.9,0.21,0.35,0.011,False,False,False,2015
+Port Shelter,PM7,2015-04-23,1,22.9,7.9,33.2,0.8,6.3,0.023,0.05,0.004,False,False,False,2015
+Deep Bay,DM3,2015-04-25,1,24.7,7.7,24.7,3.5,4.1,0.66,0.99,0.035,False,False,False,2015
+Victoria Harbour,VM1,2015-05-04,1,24.5,7.7,31.9,4.1,5.6,0.16,0.3,0.007,False,False,False,2015
+Victoria Harbour,VM2,2015-05-04,1,25.0,7.8,30.9,3.4,5.4,0.18,0.36,0.015,False,False,False,2015
+Victoria Harbour,VM4,2015-05-04,1,25.4,7.8,30.4,2.7,5.6,0.23,0.44,0.013,False,False,False,2015
+Victoria Harbour,VM5,2015-05-04,1,25.2,7.8,30.1,3.0,5.6,0.24,0.44,0.012,False,False,False,2015
+Eastern Buffer,EM1,2015-05-06,1,24.8,8.2,32.3,2.4,6.5,0.091,0.17,0.005,False,False,False,2015
+Eastern Buffer,EM2,2015-05-06,1,25.3,8.2,31.8,2.2,6.4,0.092,0.16,0.004,False,False,False,2015
+Junk Bay,JM4,2015-05-06,1,25.1,8.2,32.0,2.4,6.5,0.11,0.2,0.008,False,False,False,2015
+North Western,NM3,2015-05-07,1,26.7,8.0,22.8,5.1,5.9,0.72,1.02,0.018,False,False,False,2015
+Port Shelter,PM7,2015-05-08,1,26.6,8.2,33.4,2.3,6.9,0.001,0.03,0.006,True,False,False,2015
+Deep Bay,DM3,2015-05-09,1,28.3,7.7,13.4,6.3,6.2,1.9,2.56,0.052,False,False,False,2015
+Mirs Bay,MM15,2015-05-11,1,26.0,8.2,31.7,2.2,6.7,0.11,0.14,0.005,False,False,False,2015
+Western Buffer,WM2,2015-05-13,1,25.6,8.1,28.6,3.8,6.4,0.33,0.56,0.013,False,False,False,2015
+Southern,SM6,2015-05-14,1,27.0,8.2,27.8,3.0,7.7,0.33,0.43,0.002,False,False,False,2015
+Southern,SM9,2015-05-15,1,26.9,8.0,28.2,3.5,5.7,0.39,0.57,0.016,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-05-21,1,25.8,8.0,22.0,8.8,5.7,0.19,0.3,0.018,False,False,False,2015
+Port Shelter,PM7,2015-06-03,1,28.9,8.1,29.0,2.2,6.4,0.07,0.12,0.001,False,False,True,2015
+North Western,NM3,2015-06-10,1,28.6,7.8,17.3,4.2,5.9,1.2,1.31,0.038,False,False,False,2015
+Western Buffer,WM2,2015-06-11,1,27.5,7.8,22.9,6.9,5.7,0.78,0.88,0.025,False,False,False,2015
+Victoria Harbour,VM1,2015-06-12,1,26.7,7.9,27.8,3.8,6.4,0.31,0.41,0.003,False,False,False,2015
+Victoria Harbour,VM2,2015-06-12,1,27.1,8.0,27.7,3.3,7.2,0.18,0.25,0.005,False,False,False,2015
+Victoria Harbour,VM4,2015-06-12,1,27.1,8.0,26.3,2.9,6.7,0.38,0.46,0.003,False,False,False,2015
+Victoria Harbour,VM5,2015-06-12,1,27.2,8.0,26.2,3.0,7.5,0.41,0.53,0.003,False,False,False,2015
+Deep Bay,DM3,2015-06-13,1,31.0,7.9,8.1,25.2,7.3,1.2,1.68,0.095,False,False,False,2015
+Eastern Buffer,EM1,2015-06-17,1,24.3,7.9,32.5,5.2,4.9,0.15,0.25,0.007,False,False,False,2015
+Eastern Buffer,EM2,2015-06-17,1,24.3,7.9,32.9,3.0,5.1,0.094,0.17,0.005,False,False,False,2015
+Junk Bay,JM4,2015-06-17,1,24.0,7.9,33.0,3.4,4.5,0.15,0.24,0.012,False,False,False,2015
+Southern,SM6,2015-06-18,1,28.2,8.2,23.6,3.7,11.0,0.45,0.57,0.006,False,False,False,2015
+Mirs Bay,MM15,2015-06-19,1,27.5,8.0,33.9,2.3,7.0,0.001,0.02,0.005,True,False,False,2015
+Southern,SM9,2015-06-22,1,29.3,8.4,19.8,3.0,9.2,0.48,0.52,0.009,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-06-25,1,28.6,8.3,26.3,2.8,6.6,0.18,0.27,0.007,False,False,False,2015
+Southern,SM9,2015-07-02,1,27.8,8.1,23.0,3.5,7.6,0.48,0.58,0.009,False,False,False,2015
+North Western,NM3,2015-07-03,1,29.4,7.9,15.2,6.7,6.0,1.3,1.46,0.042,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-07-08,1,30.2,8.3,32.2,2.7,6.3,0.001,0.04,0.006,True,False,False,2015
+Eastern Buffer,EM1,2015-07-10,1,26.8,8.3,32.9,2.9,6.8,0.001,0.03,0.005,True,False,False,2015
+Eastern Buffer,EM2,2015-07-10,1,26.7,8.4,32.9,2.7,6.7,0.001,0.02,0.005,True,False,False,2015
+Junk Bay,JM4,2015-07-10,1,25.7,8.2,32.9,2.8,6.5,0.018,0.07,0.008,False,False,False,2015
+Mirs Bay,MM15,2015-07-13,1,28.4,8.3,33.2,2.3,6.1,0.001,0.02,0.006,True,False,False,2015
+Western Buffer,WM2,2015-07-16,1,28.0,8.2,29.0,4.1,6.6,0.23,0.35,0.018,False,False,False,2015
+Victoria Harbour,VM1,2015-07-17,1,26.1,8.2,32.5,3.6,5.6,0.1,0.21,0.015,False,False,False,2015
+Victoria Harbour,VM2,2015-07-17,1,26.4,8.1,32.0,4.0,4.8,0.13,0.31,0.027,False,False,False,2015
+Victoria Harbour,VM4,2015-07-17,1,26.4,8.1,31.9,3.8,4.3,0.13,0.33,0.02,False,False,False,2015
+Victoria Harbour,VM5,2015-07-17,1,26.8,8.1,30.9,4.1,4.7,0.17,0.4,0.028,False,False,False,2015
+Deep Bay,DM3,2015-07-18,1,29.9,7.5,19.1,8.9,4.1,0.89,1.3,0.091,False,False,False,2015
+Port Shelter,PM7,2015-07-20,1,28.4,8.4,31.9,2.2,6.1,0.003,0.03,0.004,False,False,False,2015
+Southern,SM6,2015-07-29,1,29.0,8.8,20.3,3.8,12.5,0.38,0.53,0.008,False,False,False,2015
+Deep Bay,DM3,2015-08-03,1,29.4,7.4,13.5,11.6,4.0,1.4,1.75,0.082,False,False,False,2015
+Eastern Buffer,EM1,2015-08-05,1,25.8,7.9,32.2,3.6,6.0,0.048,0.12,0.004,False,False,False,2015
+Eastern Buffer,EM2,2015-08-05,1,25.4,7.9,32.4,3.4,6.7,0.04,0.11,0.004,False,False,False,2015
+Junk Bay,JM4,2015-08-05,1,25.7,7.9,31.8,3.4,7.1,0.05,0.15,0.009,False,False,False,2015
+Victoria Harbour,VM1,2015-08-06,1,24.5,7.7,32.4,3.4,5.3,0.099,0.2,0.004,False,False,False,2015
+Victoria Harbour,VM2,2015-08-06,1,25.6,7.8,30.7,3.1,5.4,0.22,0.36,0.005,False,False,False,2015
+Victoria Harbour,VM4,2015-08-06,1,26.1,7.8,30.2,3.1,6.2,0.23,0.37,0.004,False,False,False,2015
+Victoria Harbour,VM5,2015-08-06,1,26.2,7.8,29.9,3.1,6.4,0.28,0.42,0.012,False,False,False,2015
+Southern,SM9,2015-08-07,1,26.3,7.8,28.8,3.6,6.0,0.31,0.42,0.017,False,False,False,2015
+Western Buffer,WM2,2015-08-07,1,27.0,7.8,27.3,3.1,5.9,0.47,0.59,0.021,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-08-12,1,29.9,8.0,32.1,3.0,5.2,0.001,0.04,0.004,True,False,False,2015
+Mirs Bay,MM15,2015-08-13,1,27.9,7.9,33.4,2.3,6.4,0.005,0.02,0.005,False,False,False,2015
+Southern,SM6,2015-08-14,1,26.5,7.9,28.1,3.8,6.0,0.28,0.4,0.01,False,False,False,2015
+Port Shelter,PM7,2015-08-17,1,26.8,7.9,32.3,2.5,6.3,0.001,0.02,0.005,True,False,False,2015
+North Western,NM3,2015-08-19,1,27.8,7.7,23.3,5.5,4.9,0.78,1.01,0.041,False,False,False,2015
+Victoria Harbour,VM1,2015-09-02,1,24.8,7.8,32.9,4.5,3.7,0.1,0.3,0.035,False,False,False,2015
+Victoria Harbour,VM2,2015-09-02,1,24.8,7.8,33.3,4.6,4.2,0.067,0.2,0.024,False,False,False,2015
+Victoria Harbour,VM4,2015-09-02,1,24.9,7.7,32.7,5.0,3.5,0.11,0.33,0.034,False,False,False,2015
+Victoria Harbour,VM5,2015-09-02,1,25.2,7.7,32.2,4.5,3.2,0.13,0.4,0.039,False,False,False,2015
+Southern,SM9,2015-09-04,1,26.7,7.8,29.9,5.1,4.3,0.24,0.44,0.035,False,False,False,2015
+Western Buffer,WM2,2015-09-04,1,26.2,7.8,28.8,5.6,4.2,0.31,0.53,0.037,False,False,False,2015
+Mirs Bay,MM15,2015-09-07,1,28.2,8.1,33.3,2.3,6.2,0.001,0.02,0.006,True,False,False,2015
+Port Shelter,PM7,2015-09-11,1,28.2,8.1,33.2,2.4,6.8,0.002,0.03,0.005,False,False,False,2015
+Deep Bay,DM3,2015-09-12,1,28.8,7.6,18.8,7.2,4.7,0.94,1.37,0.1,False,False,False,2015
+North Western,NM3,2015-09-16,1,27.3,7.9,27.3,8.2,5.0,0.41,0.6,0.034,False,False,False,2015
+Southern,SM6,2015-09-17,1,28.0,8.1,33.0,4.3,5.8,0.024,0.08,0.008,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-09-18,1,29.5,8.3,31.9,2.7,7.1,0.001,0.03,0.004,True,False,False,2015
+Eastern Buffer,EM1,2015-09-21,1,28.3,8.0,31.6,1.9,4.4,0.18,0.51,0.037,False,False,False,2015
+Eastern Buffer,EM2,2015-09-21,1,28.2,8.0,32.0,2.0,4.4,0.14,0.4,0.032,False,False,False,2015
+Junk Bay,JM4,2015-09-21,1,28.1,8.0,32.1,2.1,4.5,0.12,0.34,0.033,False,False,False,2015
+Victoria Harbour,VM1,2015-10-02,1,28.7,7.7,32.0,4.9,4.3,0.11,0.3,0.024,False,False,False,2015
+Victoria Harbour,VM2,2015-10-02,1,28.7,7.8,32.5,6.1,4.5,0.077,0.24,0.022,False,False,False,2015
+Victoria Harbour,VM4,2015-10-02,1,28.8,7.8,31.6,7.3,4.2,0.14,0.37,0.03,False,False,False,2015
+Victoria Harbour,VM5,2015-10-02,1,28.8,7.7,31.3,6.5,4.1,0.17,0.43,0.037,False,False,False,2015
+Southern,SM9,2015-10-05,1,28.0,7.8,30.4,19.9,5.3,0.22,0.4,0.032,False,False,False,2015
+Western Buffer,WM2,2015-10-05,1,28.3,7.8,29.9,5.5,5.1,0.23,0.41,0.029,False,False,False,2015
+Southern,SM6,2015-10-07,1,28.2,7.8,30.0,4.5,5.3,0.22,0.43,0.029,False,False,False,2015
+Mirs Bay,MM15,2015-10-08,1,28.0,7.9,32.8,4.7,6.0,0.001,0.05,0.006,True,False,False,2015
+Tolo Harbour and Channel,TM3,2015-10-09,1,28.0,8.0,28.2,3.4,7.9,0.054,0.1,0.002,False,False,False,2015
+Deep Bay,DM3,2015-10-10,1,27.5,7.7,15.2,4.4,5.1,0.96,1.51,0.12,False,False,False,2015
+North Western,NM3,2015-10-12,1,27.3,7.8,30.8,6.3,5.2,0.17,0.32,0.026,False,False,False,2015
+Eastern Buffer,EM1,2015-10-15,1,27.2,7.9,32.7,4.3,5.5,0.058,0.16,0.022,False,False,False,2015
+Eastern Buffer,EM2,2015-10-15,1,27.2,7.9,32.8,4.7,5.6,0.039,0.13,0.018,False,False,False,2015
+Junk Bay,JM4,2015-10-15,1,27.3,7.9,32.6,4.2,5.2,0.067,0.18,0.025,False,False,False,2015
+Port Shelter,PM7,2015-10-19,1,27.1,8.0,33.0,2.4,6.7,0.007,0.03,0.006,False,False,False,2015
+Southern,SM9,2015-11-02,1,26.5,8.0,31.7,5.9,5.3,0.1,0.24,0.017,False,False,False,2015
+Western Buffer,WM2,2015-11-02,1,26.7,8.0,31.5,4.7,5.9,0.11,0.23,0.016,False,False,False,2015
+Victoria Harbour,VM1,2015-11-04,1,26.2,7.6,32.8,4.8,5.4,0.062,0.16,0.019,False,False,False,2015
+Victoria Harbour,VM2,2015-11-04,1,26.5,7.8,32.2,4.1,5.8,0.17,0.27,0.06,False,False,False,2015
+Victoria Harbour,VM4,2015-11-04,1,26.4,7.8,32.7,4.4,5.8,0.084,0.19,0.025,False,False,False,2015
+Victoria Harbour,VM5,2015-11-04,1,26.4,7.8,32.6,5.0,5.3,0.08,0.22,0.023,False,False,False,2015
+Deep Bay,DM3,2015-11-07,1,26.7,7.8,25.1,6.9,5.1,0.51,0.98,0.13,False,False,False,2015
+Mirs Bay,MM15,2015-11-09,1,26.1,7.9,33.3,3.3,6.4,0.002,0.02,0.005,False,False,False,2015
+North Western,NM3,2015-11-11,1,26.5,7.7,30.0,4.9,4.4,0.25,0.43,0.028,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-11-19,1,26.8,7.9,31.5,3.2,7.6,0.034,0.1,0.004,False,False,False,2015
+Port Shelter,PM7,2015-11-20,1,25.9,7.8,33.1,2.2,6.7,0.006,0.04,0.008,False,False,False,2015
+Southern,SM6,2015-11-25,1,25.8,7.8,31.4,4.2,5.9,0.17,0.31,0.021,False,False,False,2015
+Eastern Buffer,EM1,2015-11-27,1,24.4,7.8,33.1,21.7,5.8,0.046,0.11,0.012,False,False,False,2015
+Eastern Buffer,EM2,2015-11-27,1,24.3,7.8,33.2,4.7,6.3,0.015,0.05,0.008,False,False,False,2015
+Junk Bay,JM4,2015-11-27,1,24.3,7.8,33.0,4.0,6.1,0.053,0.12,0.015,False,False,False,2015
+North Western,NM3,2015-12-02,1,23.9,7.6,28.5,10.0,5.8,0.37,0.55,0.034,False,False,False,2015
+Victoria Harbour,VM1,2015-12-03,1,24.0,7.7,32.9,4.1,5.1,0.082,0.2,0.023,False,False,False,2015
+Victoria Harbour,VM2,2015-12-03,1,24.0,7.7,32.9,4.0,5.6,0.13,0.33,0.033,False,False,False,2015
+Victoria Harbour,VM4,2015-12-03,1,23.9,7.6,32.3,4.4,4.8,0.07,0.18,0.021,False,False,False,2015
+Victoria Harbour,VM5,2015-12-03,1,24.0,7.6,32.0,4.3,4.9,0.15,0.44,0.038,False,False,False,2015
+Southern,SM9,2015-12-04,1,23.6,7.7,31.6,4.3,5.7,0.16,0.37,0.029,False,False,False,2015
+Western Buffer,WM2,2015-12-04,1,23.7,7.6,32.4,4.2,5.7,0.099,0.33,0.022,False,False,False,2015
+Deep Bay,DM3,2015-12-05,1,22.6,7.8,24.5,7.8,5.8,0.78,1.59,0.13,False,False,False,2015
+Mirs Bay,MM15,2015-12-07,1,22.4,7.7,33.4,29.2,5.7,0.01,0.07,0.009,False,False,False,2015
+Port Shelter,PM7,2015-12-09,1,22.0,7.8,33.3,4.3,6.1,0.015,0.07,0.01,False,False,False,2015
+Eastern Buffer,EM1,2015-12-12,1,21.9,8.2,33.2,2.5,6.4,0.023,0.09,0.011,False,False,False,2015
+Eastern Buffer,EM2,2015-12-12,1,22.0,8.2,33.2,1.9,6.3,0.039,0.11,0.014,False,False,False,2015
+Junk Bay,JM4,2015-12-12,1,22.1,8.1,33.2,1.9,6.2,0.051,0.14,0.017,False,False,False,2015
+Southern,SM6,2015-12-17,1,20.8,7.7,33.0,5.7,6.8,0.071,0.11,0.01,False,False,False,2015
+Tolo Harbour and Channel,TM3,2015-12-18,1,19.6,7.8,32.1,4.2,7.3,0.011,0.06,0.004,False,False,False,2015
+Eastern Buffer,EM1,2016-01-04,1,19.4,7.6,31.7,2.3,7.3,0.14,0.19,0.016,False,False,False,2016
+Eastern Buffer,EM2,2016-01-04,1,19.4,7.6,31.7,2.4,7.2,0.14,0.18,0.014,False,False,False,2016
+Junk Bay,JM4,2016-01-04,1,19.4,7.6,31.8,2.3,6.6,0.14,0.19,0.015,False,False,False,2016
+Victoria Harbour,VM1,2016-01-06,1,20.0,7.4,31.1,2.8,6.4,0.23,0.39,0.031,False,False,False,2016
+Victoria Harbour,VM2,2016-01-06,1,19.8,7.6,31.5,2.5,6.1,0.19,0.32,0.035,False,False,False,2016
+Victoria Harbour,VM4,2016-01-06,1,20.1,7.5,31.6,2.8,5.6,0.22,0.45,0.049,False,False,False,2016
+Victoria Harbour,VM5,2016-01-06,1,20.2,7.5,31.4,2.4,5.5,0.22,0.53,0.049,False,False,False,2016
+Southern,SM9,2016-01-07,1,20.2,7.6,31.3,2.7,6.4,0.22,0.41,0.025,False,False,False,2016
+Western Buffer,WM2,2016-01-07,1,19.9,7.5,31.2,8.4,6.9,0.21,0.44,0.027,False,False,False,2016
+Deep Bay,DM3,2016-01-11,1,19.6,8.1,24.1,6.6,6.1,0.72,1.18,0.085,False,False,False,2016
+North Western,NM3,2016-01-13,1,19.7,8.4,29.2,1.6,7.4,0.34,0.56,0.005,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-01-14,1,19.0,8.1,29.8,3.3,9.2,0.001,0.12,0.01,True,False,False,2016
+Southern,SM6,2016-01-18,1,18.7,7.7,31.5,2.5,6.8,0.1,0.15,0.01,False,False,False,2016
+Port Shelter,PM7,2016-01-22,1,18.2,7.6,31.3,2.7,6.7,0.11,0.16,0.014,False,False,False,2016
+Mirs Bay,MM15,2016-01-28,1,16.0,7.7,31.4,9.0,6.8,0.12,0.17,0.01,False,False,False,2016
+North Western,NM3,2016-02-01,1,15.7,7.3,25.7,3.9,7.3,0.44,0.82,0.034,False,False,False,2016
+Deep Bay,DM3,2016-02-03,1,13.8,7.3,19.3,4.1,4.9,0.71,1.71,0.11,False,False,False,2016
+Victoria Harbour,VM1,2016-02-11,1,15.6,7.5,30.9,3.1,8.0,0.16,0.23,0.01,False,False,False,2016
+Victoria Harbour,VM2,2016-02-11,1,15.6,7.6,30.9,3.5,7.9,0.16,0.25,0.012,False,False,False,2016
+Victoria Harbour,VM4,2016-02-11,1,15.8,7.6,30.9,3.2,7.9,0.15,0.25,0.004,False,False,False,2016
+Victoria Harbour,VM5,2016-02-11,1,15.8,7.6,31.0,3.6,6.9,0.16,0.31,0.01,False,False,False,2016
+Southern,SM9,2016-02-12,1,16.1,7.5,30.0,3.8,6.9,0.22,0.4,0.024,False,False,False,2016
+Western Buffer,WM2,2016-02-12,1,16.1,7.6,29.7,4.1,7.3,0.23,0.4,0.023,False,False,False,2016
+Port Shelter,PM7,2016-02-15,1,15.8,7.6,31.4,2.9,8.5,0.047,0.09,0.009,False,False,False,2016
+Mirs Bay,MM15,2016-02-18,1,15.1,7.6,30.3,2.2,8.7,0.16,0.22,0.004,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-02-19,1,15.6,7.8,29.2,3.0,8.7,0.001,0.05,0.004,True,False,False,2016
+Eastern Buffer,EM1,2016-02-20,1,15.3,8.0,30.9,0.4,8.1,0.17,0.23,0.012,False,False,False,2016
+Eastern Buffer,EM2,2016-02-20,1,15.2,8.0,30.8,0.3,8.2,0.18,0.24,0.013,False,False,False,2016
+Junk Bay,JM4,2016-02-20,1,15.3,8.0,30.9,0.4,8.2,0.17,0.25,0.016,False,False,False,2016
+Southern,SM6,2016-02-29,1,16.3,7.7,31.1,2.8,8.3,0.1,0.14,0.007,False,False,False,2016
+North Western,NM3,2016-03-02,1,16.6,8.2,29.1,1.4,7.8,0.28,0.43,0.018,False,False,False,2016
+Mirs Bay,MM15,2016-03-03,1,16.6,7.8,31.2,2.5,10.6,0.017,0.08,0.004,False,False,False,2016
+Eastern Buffer,EM1,2016-03-04,1,17.2,7.8,31.1,2.6,9.1,0.051,0.13,0.004,False,False,False,2016
+Eastern Buffer,EM2,2016-03-04,1,16.9,7.8,31.2,2.5,9.7,0.036,0.11,0.005,False,False,False,2016
+Junk Bay,JM4,2016-03-04,1,17.0,7.7,31.1,2.7,9.7,0.048,0.11,0.006,False,False,False,2016
+Southern,SM6,2016-03-07,1,18.0,8.5,31.1,1.2,11.5,0.001,0.03,0.006,True,False,False,2016
+Victoria Harbour,VM1,2016-03-10,1,17.1,8.2,31.3,1.0,6.5,0.076,0.18,0.004,False,False,False,2016
+Victoria Harbour,VM2,2016-03-10,1,17.2,8.2,31.5,1.1,6.3,0.07,0.19,0.005,False,False,False,2016
+Victoria Harbour,VM4,2016-03-10,1,17.1,8.2,31.2,1.2,5.8,0.091,0.25,0.006,False,False,False,2016
+Victoria Harbour,VM5,2016-03-10,1,17.3,8.2,31.2,1.3,6.4,0.096,0.23,0.005,False,False,False,2016
+Southern,SM9,2016-03-11,1,16.7,8.3,30.1,1.7,7.4,0.12,0.22,0.006,False,False,False,2016
+Western Buffer,WM2,2016-03-11,1,17.1,8.3,31.4,22.4,8.2,0.058,0.15,0.004,False,False,False,2016
+Port Shelter,PM7,2016-03-14,1,16.4,8.3,31.7,0.7,6.9,0.02,0.06,0.004,False,False,False,2016
+Deep Bay,DM3,2016-03-16,1,16.3,7.7,23.0,2.6,6.2,0.79,1.21,0.07,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-03-18,1,16.4,8.1,30.1,0.7,6.6,0.054,0.16,0.004,False,False,False,2016
+Port Shelter,PM7,2016-04-01,1,18.6,8.0,31.7,2.3,11.9,0.001,0.02,0.004,True,False,False,2016
+Southern,SM9,2016-04-07,1,19.3,8.0,28.9,1.6,6.8,0.21,0.36,0.002,False,False,False,2016
+Western Buffer,WM2,2016-04-07,1,19.4,8.0,28.8,1.7,6.9,0.2,0.35,0.003,False,False,False,2016
+Victoria Harbour,VM1,2016-04-08,1,19.2,8.0,31.7,1.2,7.6,0.1,0.29,0.015,False,False,False,2016
+Victoria Harbour,VM2,2016-04-08,1,19.1,7.9,31.6,2.1,7.1,0.097,0.28,0.009,False,False,False,2016
+Victoria Harbour,VM4,2016-04-08,1,19.2,8.0,31.3,1.8,7.1,0.11,0.32,0.015,False,False,False,2016
+Victoria Harbour,VM5,2016-04-08,1,19.2,7.9,30.8,2.6,6.8,0.13,0.38,0.018,False,False,False,2016
+Eastern Buffer,EM1,2016-04-11,1,19.8,8.0,32.2,0.6,8.1,0.037,0.12,0.007,False,False,False,2016
+Eastern Buffer,EM2,2016-04-11,1,19.7,8.0,32.3,0.6,8.0,0.036,0.12,0.007,False,False,False,2016
+Junk Bay,JM4,2016-04-11,1,19.5,7.9,32.0,1.0,6.9,0.089,0.26,0.015,False,False,False,2016
+Deep Bay,DM3,2016-04-13,1,22.1,7.4,15.1,5.6,5.8,0.93,1.57,0.06,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-04-14,1,21.2,8.0,25.1,3.0,6.4,0.37,0.7,0.004,False,False,False,2016
+Mirs Bay,MM15,2016-04-18,1,20.8,8.2,31.7,0.9,9.3,0.006,0.11,0.003,False,False,False,2016
+North Western,NM3,2016-04-25,1,22.5,7.8,20.3,15.7,5.9,0.8,1.12,0.049,False,False,False,2016
+Southern,SM6,2016-04-28,1,22.4,8.0,27.9,1.3,5.0,0.33,0.5,0.018,False,False,False,2016
+Eastern Buffer,EM1,2016-05-04,1,22.8,7.6,31.7,1.2,5.8,0.049,0.16,0.014,False,False,False,2016
+Eastern Buffer,EM2,2016-05-04,1,22.7,7.6,31.8,0.9,5.9,0.039,0.14,0.008,False,False,False,2016
+Junk Bay,JM4,2016-05-04,1,22.6,8.0,32.0,1.6,5.0,0.044,0.15,0.011,False,False,False,2016
+Victoria Harbour,VM1,2016-05-05,1,23.3,7.9,31.3,1.1,5.2,0.091,0.26,0.024,False,False,False,2016
+Victoria Harbour,VM2,2016-05-05,1,23.5,7.9,30.8,4.3,5.0,0.13,0.37,0.036,False,False,False,2016
+Victoria Harbour,VM4,2016-05-05,1,23.3,7.9,30.8,2.1,4.8,0.13,0.38,0.029,False,False,False,2016
+Victoria Harbour,VM5,2016-05-05,1,23.4,7.9,30.3,1.3,5.3,0.16,0.52,0.044,False,False,False,2016
+Southern,SM9,2016-05-06,1,24.6,8.0,27.4,1.9,5.5,0.3,0.48,0.015,False,False,False,2016
+Western Buffer,WM2,2016-05-06,1,24.3,8.0,27.2,1.6,5.2,0.29,0.47,0.011,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-05-11,1,25.0,7.7,22.8,6.8,7.4,0.29,0.5,0.039,False,False,False,2016
+Deep Bay,DM3,2016-05-12,1,26.8,7.2,11.0,4.9,4.4,1.2,1.66,0.13,False,False,False,2016
+North Western,NM3,2016-05-13,1,25.4,7.5,18.4,29.5,5.0,0.88,1.09,0.082,False,False,False,2016
+Southern,SM6,2016-05-19,1,25.1,7.7,32.3,2.0,6.1,0.014,0.04,0.001,False,False,True,2016
+Mirs Bay,MM15,2016-05-23,1,26.6,7.6,31.0,0.5,5.5,0.019,0.06,0.001,False,False,True,2016
+Port Shelter,PM7,2016-05-25,1,27.6,7.6,30.3,1.8,5.8,0.016,0.04,0.001,False,False,True,2016
+Eastern Buffer,EM1,2016-06-01,1,27.4,7.8,29.4,0.9,5.7,0.22,0.31,0.001,False,False,True,2016
+Eastern Buffer,EM2,2016-06-01,1,27.2,7.8,32.0,0.9,5.7,0.14,0.22,0.001,False,False,True,2016
+Junk Bay,JM4,2016-06-01,1,27.1,7.8,30.5,1.0,5.7,0.15,0.24,0.01,False,False,False,2016
+Southern,SM6,2016-06-02,1,28.7,8.3,23.2,1.6,7.8,0.39,0.48,0.002,False,False,False,2016
+Deep Bay,DM3,2016-06-03,1,31.1,7.6,9.1,21.4,6.1,1.2,1.42,0.075,False,False,False,2016
+Victoria Harbour,VM1,2016-06-06,1,25.6,7.9,31.6,0.9,5.1,0.074,0.17,0.002,False,False,False,2016
+Victoria Harbour,VM2,2016-06-06,1,26.0,8.0,31.1,1.3,5.0,0.11,0.21,0.001,False,False,True,2016
+Victoria Harbour,VM4,2016-06-06,1,26.2,8.0,30.6,0.9,4.8,0.14,0.25,0.005,False,False,False,2016
+Victoria Harbour,VM5,2016-06-06,1,26.5,8.0,29.4,1.0,5.3,0.19,0.34,0.007,False,False,False,2016
+Southern,SM9,2016-06-08,1,27.4,8.1,26.3,1.4,5.4,0.34,0.45,0.016,False,False,False,2016
+Western Buffer,WM2,2016-06-08,1,27.0,8.0,26.9,1.0,4.7,0.4,0.52,0.018,False,False,False,2016
+Port Shelter,PM7,2016-06-10,1,28.8,8.2,30.1,0.9,5.6,0.022,0.06,0.001,False,False,True,2016
+Tolo Harbour and Channel,TM3,2016-06-13,1,27.7,8.3,27.5,1.3,7.0,0.035,0.09,0.004,False,False,False,2016
+Mirs Bay,MM15,2016-06-16,1,27.1,6.9,33.5,2.4,5.3,0.001,0.02,0.001,True,False,True,2016
+North Western,NM3,2016-06-20,1,28.4,7.9,15.6,4.5,5.1,0.95,1.12,0.048,False,False,False,2016
+Eastern Buffer,EM1,2016-07-04,1,26.7,7.9,25.5,3.5,5.3,0.3,0.36,0.013,False,False,False,2016
+Eastern Buffer,EM2,2016-07-04,1,26.4,7.7,26.5,2.8,6.2,0.26,0.31,0.012,False,False,False,2016
+Junk Bay,JM4,2016-07-04,1,25.8,7.9,28.1,2.9,5.9,0.28,0.33,0.009,False,False,False,2016
+Victoria Harbour,VM1,2016-07-06,1,25.9,7.2,26.3,2.5,5.6,0.36,0.51,0.024,False,False,False,2016
+Victoria Harbour,VM2,2016-07-06,1,26.5,7.4,24.4,1.2,4.7,0.44,0.63,0.026,False,False,False,2016
+Victoria Harbour,VM4,2016-07-06,1,26.5,7.4,24.2,1.2,4.6,0.44,0.63,0.027,False,False,False,2016
+Victoria Harbour,VM5,2016-07-06,1,26.4,7.4,24.3,1.2,4.5,0.44,0.62,0.026,False,False,False,2016
+Southern,SM9,2016-07-07,1,27.3,7.5,22.8,1.4,6.0,0.5,0.58,0.015,False,False,False,2016
+Western Buffer,WM2,2016-07-07,1,26.6,7.3,24.1,1.9,5.1,0.46,0.57,0.026,False,False,False,2016
+Southern,SM6,2016-07-08,1,28.6,7.9,23.0,12.4,9.5,0.29,0.37,0.001,False,False,True,2016
+Deep Bay,DM3,2016-07-13,1,29.2,7.0,8.0,9.6,5.2,0.91,1.95,0.24,False,False,False,2016
+North Western,NM3,2016-07-14,1,27.5,7.7,17.1,4.1,5.9,0.92,1.06,0.045,False,False,False,2016
+Mirs Bay,MM15,2016-07-15,1,29.1,8.2,30.2,9.7,6.5,0.015,0.05,0.001,False,False,True,2016
+Tolo Harbour and Channel,TM3,2016-07-18,1,29.9,8.0,30.7,3.4,5.7,0.003,0.04,0.001,False,False,True,2016
+Port Shelter,PM7,2016-07-25,1,28.3,8.1,33.4,0.9,5.3,0.002,0.02,0.001,False,False,True,2016
+North Western,NM3,2016-08-01,1,27.3,8.0,25.2,7.7,6.1,0.42,0.5,0.004,False,False,False,2016
+Deep Bay,DM3,2016-08-03,1,27.6,7.3,14.4,11.3,6.7,0.73,1.4,0.12,False,False,False,2016
+Victoria Harbour,VM1,2016-08-04,1,24.0,7.8,32.9,6.0,5.0,0.1,0.19,0.017,False,False,False,2016
+Victoria Harbour,VM2,2016-08-04,1,24.1,7.8,32.3,4.2,4.7,0.12,0.25,0.023,False,False,False,2016
+Victoria Harbour,VM4,2016-08-04,1,24.4,7.8,31.7,4.6,4.6,0.14,0.31,0.027,False,False,False,2016
+Victoria Harbour,VM5,2016-08-04,1,24.4,7.8,31.2,4.9,4.9,0.16,0.37,0.028,False,False,False,2016
+Southern,SM9,2016-08-05,1,25.2,7.8,29.2,10.0,6.3,0.29,0.44,0.03,False,False,False,2016
+Western Buffer,WM2,2016-08-05,1,25.5,7.8,29.0,31.1,6.2,0.27,0.42,0.029,False,False,False,2016
+Port Shelter,PM7,2016-08-08,1,28.9,8.0,33.2,2.3,5.9,0.001,0.01,0.002,True,False,False,2016
+Mirs Bay,MM15,2016-08-10,1,27.0,8.1,33.0,4.9,6.3,0.006,0.03,0.003,False,False,False,2016
+Eastern Buffer,EM1,2016-08-11,1,25.3,7.8,31.0,4.3,5.3,0.17,0.36,0.032,False,False,False,2016
+Eastern Buffer,EM2,2016-08-11,1,25.3,7.9,30.2,3.3,5.8,0.14,0.29,0.022,False,False,False,2016
+Junk Bay,JM4,2016-08-11,1,24.9,7.9,32.0,3.0,5.0,0.15,0.31,0.026,False,False,False,2016
+Southern,SM6,2016-08-12,1,26.9,8.4,27.5,2.6,10.9,0.16,0.22,0.001,False,False,True,2016
+Tolo Harbour and Channel,TM3,2016-08-19,1,28.2,8.5,24.2,2.8,6.9,0.001,0.07,0.005,True,False,False,2016
+Deep Bay,DM3,2016-09-01,1,29.4,7.4,20.0,14.1,5.6,0.76,1.23,0.12,False,False,False,2016
+North Western,NM3,2016-09-02,1,28.3,7.7,23.3,18.2,4.4,0.7,0.92,0.045,False,False,False,2016
+Victoria Harbour,VM1,2016-09-05,1,27.4,7.7,31.7,4.1,5.6,0.088,0.15,0.008,False,False,False,2016
+Victoria Harbour,VM2,2016-09-05,1,26.9,7.7,31.8,3.4,6.1,0.13,0.22,0.019,False,False,False,2016
+Victoria Harbour,VM4,2016-09-05,1,26.6,7.5,31.3,5.0,6.2,0.19,0.35,0.036,False,False,False,2016
+Victoria Harbour,VM5,2016-09-05,1,27.1,7.5,31.1,12.3,6.0,0.21,0.38,0.039,False,False,False,2016
+Southern,SM9,2016-09-07,1,27.3,7.8,28.8,4.7,6.1,0.29,0.45,0.035,False,False,False,2016
+Western Buffer,WM2,2016-09-07,1,27.4,7.8,28.1,4.2,5.0,0.35,0.52,0.037,False,False,False,2016
+Southern,SM6,2016-09-08,1,27.5,7.9,29.4,5.0,4.9,0.052,0.12,0.011,False,False,False,2016
+Mirs Bay,MM15,2016-09-09,1,28.1,8.1,32.2,19.8,5.8,0.001,0.005,0.001,True,True,True,2016
+Port Shelter,PM7,2016-09-12,1,29.4,8.2,30.3,3.5,6.3,0.004,0.02,0.001,False,False,True,2016
+Eastern Buffer,EM1,2016-09-15,1,27.6,8.2,31.7,3.4,5.8,0.069,0.13,0.009,False,False,False,2016
+Eastern Buffer,EM2,2016-09-15,1,28.3,8.3,31.6,2.9,7.0,0.038,0.09,0.002,False,False,False,2016
+Junk Bay,JM4,2016-09-15,1,27.5,8.1,31.6,4.3,5.4,0.095,0.18,0.014,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-09-29,1,28.3,7.7,31.9,41.8,6.6,0.004,0.09,0.014,False,False,False,2016
+Victoria Harbour,VM1,2016-10-03,1,28.2,7.8,32.3,8.1,5.7,0.04,0.14,0.017,False,False,False,2016
+Victoria Harbour,VM2,2016-10-03,1,28.2,7.9,32.3,7.1,5.7,0.044,0.15,0.018,False,False,False,2016
+Victoria Harbour,VM4,2016-10-03,1,28.2,7.8,31.8,5.7,5.4,0.068,0.23,0.026,False,False,False,2016
+Victoria Harbour,VM5,2016-10-03,1,28.3,7.8,31.4,8.7,5.9,0.092,0.31,0.032,False,False,False,2016
+Southern,SM9,2016-10-06,1,28.6,7.9,31.0,4.5,5.0,0.025,0.11,0.012,False,False,False,2016
+Western Buffer,WM2,2016-10-06,1,28.3,7.8,30.7,6.5,5.2,0.12,0.29,0.024,False,False,False,2016
+North Western,NM3,2016-10-07,1,28.6,7.8,29.5,5.8,5.0,0.19,0.35,0.028,False,False,False,2016
+Deep Bay,DM3,2016-10-08,1,28.8,7.3,20.6,4.8,4.9,0.59,1.26,0.16,False,False,False,2016
+Eastern Buffer,EM1,2016-10-12,1,27.7,8.0,32.4,4.1,5.9,0.031,0.08,0.008,False,False,False,2016
+Eastern Buffer,EM2,2016-10-12,1,27.7,8.0,32.5,4.7,6.2,0.016,0.05,0.005,False,False,False,2016
+Junk Bay,JM4,2016-10-12,1,27.7,8.0,32.4,6.4,6.0,0.029,0.07,0.008,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-10-13,1,27.2,7.9,29.2,1.2,5.6,0.013,0.08,0.004,False,False,False,2016
+Port Shelter,PM7,2016-10-17,1,27.3,8.0,32.6,2.4,5.9,0.001,0.02,0.003,True,False,False,2016
+Southern,SM6,2016-10-20,1,27.0,8.0,32.0,6.4,5.8,0.096,0.14,0.018,False,False,False,2016
+Mirs Bay,MM15,2016-10-24,1,27.4,8.1,31.3,8.6,6.4,0.13,0.15,0.017,False,False,False,2016
+Deep Bay,DM3,2016-11-02,1,25.9,7.3,22.6,13.7,6.9,0.78,1.23,0.098,False,False,False,2016
+Victoria Harbour,VM1,2016-11-03,1,25.8,7.8,31.0,5.5,5.9,0.071,0.12,0.014,False,False,False,2016
+Victoria Harbour,VM2,2016-11-03,1,26.0,7.9,31.2,5.9,5.8,0.073,0.13,0.015,False,False,False,2016
+Victoria Harbour,VM4,2016-11-03,1,25.8,7.9,31.1,5.9,5.9,0.078,0.15,0.017,False,False,False,2016
+Victoria Harbour,VM5,2016-11-03,1,26.1,7.9,31.3,5.9,5.5,0.1,0.18,0.019,False,False,False,2016
+Southern,SM9,2016-11-04,1,26.1,7.9,31.0,41.1,5.8,0.12,0.27,0.021,False,False,False,2016
+Western Buffer,WM2,2016-11-04,1,26.1,7.9,31.2,118.0,5.6,0.086,0.21,0.023,False,False,False,2016
+North Western,NM3,2016-11-07,1,26.4,7.8,30.0,5.5,5.5,0.26,0.41,0.049,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-11-10,1,25.7,7.6,30.3,3.3,4.9,0.01,0.11,0.005,False,False,False,2016
+Eastern Buffer,EM1,2016-11-11,1,25.3,7.7,31.3,5.6,6.4,0.043,0.16,0.012,False,False,False,2016
+Eastern Buffer,EM2,2016-11-11,1,25.3,7.7,31.3,6.8,5.9,0.059,0.18,0.013,False,False,False,2016
+Junk Bay,JM4,2016-11-11,1,25.3,7.7,31.4,8.8,5.4,0.05,0.15,0.012,False,False,False,2016
+Southern,SM6,2016-11-21,1,25.4,8.0,31.6,21.0,5.8,0.093,0.17,0.017,False,False,False,2016
+Port Shelter,PM7,2016-11-23,1,24.5,8.0,30.7,12.1,5.7,0.025,0.08,0.002,False,False,False,2016
+Mirs Bay,MM15,2016-11-24,1,23.8,8.0,31.0,26.7,6.0,0.038,0.09,0.009,False,False,False,2016
+Victoria Harbour,VM1,2016-12-01,1,22.6,7.9,31.0,6.8,5.7,0.11,0.18,0.012,False,False,False,2016
+Victoria Harbour,VM2,2016-12-01,1,22.8,8.0,31.0,5.4,6.0,0.11,0.18,0.014,False,False,False,2016
+Victoria Harbour,VM4,2016-12-01,1,23.0,8.0,31.1,28.4,6.0,0.1,0.18,0.014,False,False,False,2016
+Victoria Harbour,VM5,2016-12-01,1,23.1,8.0,31.0,4.6,5.7,0.13,0.24,0.021,False,False,False,2016
+Southern,SM9,2016-12-02,1,22.9,8.0,31.2,6.9,6.0,0.13,0.23,0.016,False,False,False,2016
+Western Buffer,WM2,2016-12-02,1,22.8,8.0,31.1,5.3,5.7,0.1,0.21,0.017,False,False,False,2016
+Deep Bay,DM3,2016-12-03,1,21.2,7.8,25.5,6.0,6.2,0.65,1.34,0.11,False,False,False,2016
+Mirs Bay,MM15,2016-12-05,1,22.6,8.0,30.9,3.3,6.6,0.13,0.16,0.012,False,False,False,2016
+North Western,NM3,2016-12-07,1,22.3,7.9,30.6,5.2,5.7,0.19,0.34,0.025,False,False,False,2016
+Port Shelter,PM7,2016-12-09,1,22.0,8.1,31.1,3.3,7.2,0.048,0.08,0.001,False,False,True,2016
+Eastern Buffer,EM1,2016-12-10,1,22.4,8.2,31.0,1.3,6.6,0.14,0.21,0.02,False,False,False,2016
+Eastern Buffer,EM2,2016-12-10,1,22.4,8.1,31.0,0.6,6.8,0.13,0.17,0.015,False,False,False,2016
+Junk Bay,JM4,2016-12-10,1,22.4,8.2,30.9,1.1,6.8,0.15,0.23,0.02,False,False,False,2016
+Tolo Harbour and Channel,TM3,2016-12-12,1,22.5,8.1,29.7,3.1,7.6,0.028,0.06,0.001,False,False,True,2016
+Southern,SM6,2016-12-19,1,21.3,8.1,30.7,5.4,7.3,0.081,0.11,0.003,False,False,False,2016
+North Western,NM3,2017-01-04,1,20.3,8.3,29.5,8.0,8.0,0.2,0.31,0.007,False,False,False,2017
+Victoria Harbour,VM1,2017-01-05,1,20.2,8.0,30.4,0.8,6.8,0.11,0.26,0.004,False,False,False,2017
+Victoria Harbour,VM2,2017-01-05,1,20.3,8.1,30.4,0.9,6.6,0.12,0.31,0.026,False,False,False,2017
+Victoria Harbour,VM4,2017-01-05,1,20.3,8.1,30.4,1.3,6.5,0.13,0.35,0.004,False,False,False,2017
+Victoria Harbour,VM5,2017-01-05,1,20.3,8.1,30.3,3.7,6.2,0.12,0.4,0.008,False,False,False,2017
+Southern,SM9,2017-01-06,1,20.5,7.9,30.2,3.8,6.9,0.16,0.31,0.001,False,False,True,2017
+Western Buffer,WM2,2017-01-06,1,20.4,7.9,30.1,3.2,6.6,0.14,0.29,0.012,False,False,False,2017
+Deep Bay,DM3,2017-01-07,1,21.7,7.7,24.3,4.8,7.2,0.77,1.37,0.1,False,False,False,2017
+Eastern Buffer,EM1,2017-01-09,1,20.3,8.1,30.5,0.6,4.5,0.12,0.26,0.021,False,False,False,2017
+Eastern Buffer,EM2,2017-01-09,1,20.3,8.2,30.7,0.5,6.7,0.097,0.19,0.014,False,False,False,2017
+Junk Bay,JM4,2017-01-09,1,20.4,8.1,30.6,0.7,6.8,0.11,0.21,0.016,False,False,False,2017
+Southern,SM6,2017-01-11,1,20.1,8.2,31.1,0.6,7.6,0.034,0.09,0.008,False,False,False,2017
+Mirs Bay,MM15,2017-01-13,1,19.5,8.0,30.7,3.6,5.9,0.021,0.08,0.007,False,False,False,2017
+Port Shelter,PM7,2017-01-16,1,19.2,8.0,30.7,2.4,5.9,0.035,0.11,0.008,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-01-18,1,19.2,8.0,29.9,4.4,5.0,0.037,0.19,0.007,False,False,False,2017
+Deep Bay,DM3,2017-02-01,1,19.7,7.6,25.2,9.2,6.3,0.76,1.11,0.086,False,False,False,2017
+Victoria Harbour,VM1,2017-02-02,1,18.4,7.1,31.1,4.2,7.2,0.087,0.17,0.003,False,False,False,2017
+Victoria Harbour,VM2,2017-02-02,1,18.3,7.2,31.0,4.6,6.3,0.13,0.22,0.004,False,False,False,2017
+Victoria Harbour,VM4,2017-02-02,1,18.4,7.2,31.0,4.3,6.6,0.13,0.22,0.006,False,False,False,2017
+Victoria Harbour,VM5,2017-02-02,1,18.6,7.2,30.9,4.7,6.2,0.15,0.27,0.008,False,False,False,2017
+Southern,SM9,2017-02-03,1,18.8,7.8,30.6,4.7,6.1,0.18,0.43,0.028,False,False,False,2017
+Western Buffer,WM2,2017-02-03,1,18.9,7.7,30.6,4.2,5.9,0.16,0.37,0.016,False,False,False,2017
+North Western,NM3,2017-02-06,1,19.7,7.6,28.8,5.0,6.0,0.33,0.54,0.024,False,False,False,2017
+Eastern Buffer,EM1,2017-02-10,1,17.1,8.0,30.9,6.9,6.8,0.18,0.22,0.02,False,False,False,2017
+Eastern Buffer,EM2,2017-02-10,1,17.1,8.0,31.0,1.4,6.8,0.18,0.23,0.019,False,False,False,2017
+Junk Bay,JM4,2017-02-10,1,16.8,8.0,31.1,6.1,7.0,0.18,0.23,0.021,False,False,False,2017
+Port Shelter,PM7,2017-02-13,1,17.4,7.9,31.1,5.5,7.5,0.074,0.11,0.007,False,False,False,2017
+Southern,SM6,2017-02-15,1,16.9,7.8,31.1,5.4,6.3,0.2,0.23,0.018,False,False,False,2017
+Mirs Bay,MM15,2017-02-17,1,17.7,7.7,31.2,2.7,7.3,0.15,0.17,0.015,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-02-20,1,20.3,7.7,29.8,3.7,6.8,0.008,0.05,0.002,False,False,False,2017
+North Western,NM3,2017-03-01,1,17.5,7.9,30.5,11.5,6.6,0.23,0.39,0.028,False,False,False,2017
+Southern,SM9,2017-03-02,1,17.4,7.6,31.4,4.8,6.4,0.15,0.31,0.025,False,False,False,2017
+Western Buffer,WM2,2017-03-02,1,17.3,7.6,31.3,4.2,6.4,0.14,0.29,0.025,False,False,False,2017
+Victoria Harbour,VM1,2017-03-03,1,17.8,7.7,31.9,3.0,6.5,0.11,0.18,0.005,False,False,False,2017
+Victoria Harbour,VM2,2017-03-03,1,17.6,7.7,31.8,2.9,6.8,0.11,0.18,0.014,False,False,False,2017
+Victoria Harbour,VM4,2017-03-03,1,17.6,7.7,31.6,3.6,6.5,0.14,0.26,0.011,False,False,False,2017
+Victoria Harbour,VM5,2017-03-03,1,17.6,7.7,31.5,3.2,6.5,0.15,0.28,0.024,False,False,False,2017
+Deep Bay,DM3,2017-03-06,1,20.0,7.8,24.6,4.4,8.0,0.78,1.23,0.079,False,False,False,2017
+Eastern Buffer,EM1,2017-03-08,1,18.1,7.8,32.3,2.2,7.7,0.047,0.1,0.014,False,False,False,2017
+Eastern Buffer,EM2,2017-03-08,1,18.1,7.8,32.3,2.3,7.5,0.047,0.09,0.012,False,False,False,2017
+Junk Bay,JM4,2017-03-08,1,18.0,7.8,32.3,2.3,7.2,0.036,0.09,0.013,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-03-10,1,18.5,7.8,30.2,2.5,8.0,0.012,0.05,0.003,False,False,False,2017
+Southern,SM6,2017-03-15,1,17.9,7.7,32.2,24.0,6.9,0.076,0.14,0.014,False,False,False,2017
+Mirs Bay,MM15,2017-03-20,1,18.0,7.7,31.9,2.5,7.3,0.044,0.09,0.01,False,False,False,2017
+Port Shelter,PM7,2017-03-23,1,20.1,7.8,31.8,2.4,7.6,0.018,0.06,0.004,False,False,False,2017
+Eastern Buffer,EM1,2017-04-01,1,19.1,8.1,32.5,1.0,7.1,0.05,0.11,0.015,False,False,False,2017
+Eastern Buffer,EM2,2017-04-01,1,19.1,8.1,32.5,0.7,7.1,0.051,0.11,0.013,False,False,False,2017
+Junk Bay,JM4,2017-04-01,1,19.1,8.0,32.5,2.6,6.6,0.051,0.11,0.012,False,False,False,2017
+North Western,NM3,2017-04-03,1,20.3,7.9,28.7,4.6,6.8,0.41,0.65,0.033,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-04-05,1,21.9,8.0,29.7,2.1,6.3,0.086,0.19,0.005,False,False,False,2017
+Victoria Harbour,VM1,2017-04-06,1,20.4,8.0,31.9,0.5,7.8,0.22,0.29,0.045,False,False,False,2017
+Victoria Harbour,VM2,2017-04-06,1,20.2,8.0,32.4,0.7,5.7,0.047,0.14,0.004,False,False,False,2017
+Victoria Harbour,VM4,2017-04-06,1,20.1,8.0,32.3,1.9,6.9,0.1,0.2,0.009,False,False,False,2017
+Victoria Harbour,VM5,2017-04-06,1,20.5,8.0,32.0,0.9,6.8,0.14,0.31,0.023,False,False,False,2017
+Deep Bay,DM3,2017-04-08,1,23.7,7.9,21.0,14.7,7.2,1.2,1.37,0.021,False,False,False,2017
+Southern,SM9,2017-04-13,1,21.4,7.9,30.9,3.2,6.5,0.21,0.39,0.019,False,False,False,2017
+Western Buffer,WM2,2017-04-13,1,21.4,7.9,31.4,3.1,6.4,0.17,0.35,0.018,False,False,False,2017
+Mirs Bay,MM15,2017-04-19,1,23.6,8.1,33.0,2.4,6.9,0.001,0.02,0.004,True,False,False,2017
+Port Shelter,PM7,2017-04-21,1,24.4,8.1,32.6,2.9,8.4,0.001,0.02,0.003,True,False,False,2017
+Southern,SM6,2017-04-22,1,23.4,8.2,30.0,0.4,7.4,0.19,0.26,0.004,False,False,False,2017
+Southern,SM9,2017-05-04,1,24.3,7.8,28.8,2.9,5.8,0.34,0.51,0.008,False,False,False,2017
+Western Buffer,WM2,2017-05-04,1,24.3,7.9,27.8,2.5,5.1,0.37,0.54,0.01,False,False,False,2017
+Victoria Harbour,VM1,2017-05-05,1,24.1,7.7,31.1,2.7,4.8,0.056,0.15,0.011,False,False,False,2017
+Victoria Harbour,VM2,2017-05-05,1,24.3,7.8,30.9,4.9,4.9,0.17,0.41,0.027,False,False,False,2017
+Victoria Harbour,VM4,2017-05-05,1,24.1,7.8,31.0,2.8,4.4,0.19,0.46,0.027,False,False,False,2017
+Victoria Harbour,VM5,2017-05-05,1,24.2,7.8,30.4,2.8,5.0,0.21,0.53,0.011,False,False,False,2017
+North Western,NM3,2017-05-08,1,25.5,7.8,25.0,4.6,6.6,0.59,0.76,0.01,False,False,False,2017
+Deep Bay,DM3,2017-05-10,1,27.7,8.2,18.0,9.3,8.9,0.9,1.07,0.049,False,False,False,2017
+Southern,SM6,2017-05-11,1,26.6,7.9,29.3,3.3,6.7,0.32,0.39,0.008,False,False,False,2017
+Port Shelter,PM7,2017-05-12,1,27.6,8.0,32.5,2.1,6.5,0.001,0.03,0.002,True,False,False,2017
+Eastern Buffer,EM1,2017-05-17,1,25.9,8.3,32.0,2.7,6.2,0.067,0.11,0.001,False,False,True,2017
+Eastern Buffer,EM2,2017-05-17,1,26.0,8.3,32.0,1.1,6.4,0.061,0.11,0.001,False,False,True,2017
+Junk Bay,JM4,2017-05-17,1,26.1,8.3,32.0,2.6,6.3,0.072,0.12,0.001,False,False,True,2017
+Tolo Harbour and Channel,TM3,2017-05-19,1,26.1,8.3,29.1,4.5,7.5,0.014,0.08,0.001,False,False,True,2017
+Mirs Bay,MM15,2017-05-22,1,25.5,8.1,32.8,1.2,5.1,0.006,0.03,0.001,False,False,True,2017
+Southern,SM9,2017-06-01,1,27.2,7.9,27.5,0.8,6.4,0.42,0.57,0.022,False,False,False,2017
+Western Buffer,WM2,2017-06-01,1,27.1,7.9,28.3,1.0,6.2,0.36,0.52,0.023,False,False,False,2017
+Port Shelter,PM7,2017-06-02,1,27.0,8.0,32.2,1.4,6.2,0.006,0.04,0.004,False,False,False,2017
+Victoria Harbour,VM1,2017-06-05,1,28.1,8.0,28.3,2.2,7.5,0.32,0.41,0.003,False,False,False,2017
+Victoria Harbour,VM2,2017-06-05,1,27.9,8.0,29.1,4.2,6.6,0.3,0.39,0.008,False,False,False,2017
+Victoria Harbour,VM4,2017-06-05,1,28.1,8.1,27.8,3.6,6.7,0.39,0.48,0.009,False,False,False,2017
+Victoria Harbour,VM5,2017-06-05,1,28.2,8.1,27.2,3.8,7.5,0.4,0.53,0.007,False,False,False,2017
+Deep Bay,DM3,2017-06-07,1,31.6,7.7,14.3,6.4,6.2,1.2,1.48,0.12,False,False,False,2017
+Eastern Buffer,EM1,2017-06-08,1,27.7,8.2,30.6,10.6,9.0,0.14,0.19,0.003,False,False,False,2017
+Eastern Buffer,EM2,2017-06-08,1,27.8,8.2,30.6,0.9,9.9,0.12,0.16,0.003,False,False,False,2017
+Junk Bay,JM4,2017-06-08,1,27.9,8.2,30.3,11.9,9.7,0.11,0.15,0.003,False,False,False,2017
+Mirs Bay,MM15,2017-06-09,1,29.5,8.2,31.2,0.3,7.0,0.052,0.07,0.002,False,False,False,2017
+Southern,SM6,2017-06-12,1,29.6,8.3,27.6,2.4,7.0,0.26,0.29,0.003,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-06-14,1,29.2,7.9,30.5,1.2,5.3,0.23,0.4,0.02,False,False,False,2017
+North Western,NM3,2017-06-19,1,28.2,7.7,15.4,5.3,6.5,1.3,1.52,0.038,False,False,False,2017
+Victoria Harbour,VM1,2017-07-03,1,27.2,7.7,24.4,1.8,6.7,0.62,0.74,0.007,False,False,False,2017
+Victoria Harbour,VM2,2017-07-03,1,26.6,7.9,27.2,1.2,6.6,0.36,0.45,0.005,False,False,False,2017
+Victoria Harbour,VM4,2017-07-03,1,27.5,8.0,22.2,1.0,6.9,0.7,0.82,0.004,False,False,False,2017
+Victoria Harbour,VM5,2017-07-03,1,27.4,7.9,22.1,1.2,6.8,0.69,0.83,0.009,False,False,False,2017
+Eastern Buffer,EM1,2017-07-05,1,26.0,7.8,27.3,2.6,6.4,0.44,0.63,0.008,False,False,False,2017
+Eastern Buffer,EM2,2017-07-05,1,26.7,7.9,25.7,3.4,5.7,0.4,0.59,0.004,False,False,False,2017
+Junk Bay,JM4,2017-07-05,1,26.5,7.9,26.8,4.0,6.2,0.39,0.54,0.017,False,False,False,2017
+North Western,NM3,2017-07-06,1,27.8,7.6,11.6,8.6,7.1,1.5,1.7,0.048,False,False,False,2017
+Southern,SM9,2017-07-07,1,27.5,8.1,20.8,1.7,6.5,0.66,0.78,0.012,False,False,False,2017
+Western Buffer,WM2,2017-07-07,1,27.5,8.1,21.3,23.0,7.3,0.55,0.68,0.004,False,False,False,2017
+Deep Bay,DM3,2017-07-10,1,28.6,7.2,7.0,13.3,5.9,1.4,1.93,0.1,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-07-12,1,31.1,8.3,26.3,1.4,9.6,0.001,0.05,0.002,True,False,False,2017
+Port Shelter,PM7,2017-07-20,1,29.8,8.3,19.9,2.0,6.3,0.096,0.16,0.004,False,False,False,2017
+Southern,SM6,2017-07-21,1,28.1,8.4,21.7,1.2,10.9,0.37,0.44,0.004,False,False,False,2017
+Mirs Bay,MM15,2017-07-24,1,29.2,8.2,27.0,0.8,6.3,0.052,0.08,0.003,False,False,False,2017
+Southern,SM9,2017-08-02,1,29.0,7.9,21.7,1.4,5.7,0.56,0.71,0.02,False,False,False,2017
+Western Buffer,WM2,2017-08-02,1,29.1,7.9,20.8,1.5,5.5,0.6,0.72,0.02,False,False,False,2017
+Eastern Buffer,EM1,2017-08-03,1,28.2,7.9,26.1,2.1,6.9,0.35,0.56,0.026,False,False,False,2017
+Eastern Buffer,EM2,2017-08-03,1,28.1,7.9,26.4,1.3,6.7,0.34,0.55,0.028,False,False,False,2017
+Junk Bay,JM4,2017-08-03,1,27.7,7.9,27.7,2.5,6.3,0.31,0.45,0.025,False,False,False,2017
+Victoria Harbour,VM1,2017-08-09,1,27.2,8.0,28.9,1.1,5.4,0.27,0.38,0.019,False,False,False,2017
+Victoria Harbour,VM2,2017-08-09,1,27.2,8.0,28.9,1.1,5.5,0.3,0.43,0.023,False,False,False,2017
+Victoria Harbour,VM4,2017-08-09,1,27.3,7.9,28.4,1.5,5.8,0.3,0.47,0.026,False,False,False,2017
+Victoria Harbour,VM5,2017-08-09,1,27.7,8.0,27.0,1.2,5.0,0.38,0.56,0.025,False,False,False,2017
+Deep Bay,DM3,2017-08-11,1,30.9,7.6,12.5,10.9,5.7,0.93,1.4,0.086,False,False,False,2017
+North Western,NM3,2017-08-14,1,29.5,7.8,17.8,3.2,5.3,0.85,1.09,0.038,False,False,False,2017
+Southern,SM6,2017-08-17,1,28.0,8.5,26.7,2.0,9.4,0.15,0.25,0.005,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-08-18,1,29.1,8.2,32.7,0.7,5.5,0.001,0.01,0.014,True,False,False,2017
+Mirs Bay,MM15,2017-08-21,1,29.4,8.3,33.4,0.1,5.2,0.001,0.01,0.004,True,False,False,2017
+Port Shelter,PM7,2017-08-24,1,27.6,8.2,33.6,1.7,4.9,0.001,0.03,0.007,True,False,False,2017
+Victoria Harbour,VM1,2017-09-01,1,27.2,7.7,30.0,7.2,4.9,0.23,0.42,0.033,False,False,False,2017
+Victoria Harbour,VM2,2017-09-01,1,27.0,7.5,30.1,1.9,5.4,0.2,0.37,0.027,False,False,False,2017
+Victoria Harbour,VM4,2017-09-01,1,27.0,7.3,29.6,1.4,5.4,0.23,0.49,0.034,False,False,False,2017
+Victoria Harbour,VM5,2017-09-01,1,27.3,7.7,29.7,1.5,6.0,0.24,0.41,0.023,False,False,False,2017
+North Western,NM3,2017-09-06,1,28.0,7.7,19.9,4.2,4.4,0.76,1.07,0.044,False,False,False,2017
+Southern,SM9,2017-09-07,1,28.0,7.8,26.3,3.4,3.9,0.37,0.55,0.033,False,False,False,2017
+Western Buffer,WM2,2017-09-07,1,27.8,7.8,26.7,2.3,4.4,0.34,0.51,0.032,False,False,False,2017
+Deep Bay,DM3,2017-09-08,1,28.7,7.1,14.5,9.2,3.7,0.83,1.42,0.1,False,False,False,2017
+Eastern Buffer,EM1,2017-09-11,1,27.9,7.8,30.7,1.0,4.6,0.2,0.36,0.029,False,False,False,2017
+Eastern Buffer,EM2,2017-09-11,1,27.6,7.9,31.7,1.6,5.9,0.15,0.25,0.021,False,False,False,2017
+Junk Bay,JM4,2017-09-11,1,28.3,7.8,30.5,2.0,5.6,0.24,0.41,0.03,False,False,False,2017
+Southern,SM6,2017-09-14,1,28.6,8.0,27.0,5.3,7.9,0.27,0.39,0.012,False,False,False,2017
+Mirs Bay,MM15,2017-09-18,1,30.0,8.1,30.5,0.6,7.9,0.001,0.01,0.005,True,False,False,2017
+Tolo Harbour and Channel,TM3,2017-09-20,1,31.3,8.0,29.9,1.2,7.2,0.017,0.09,0.005,False,False,False,2017
+Port Shelter,PM7,2017-09-22,1,30.7,8.1,29.8,0.8,7.0,0.001,0.01,0.005,True,False,False,2017
+Southern,SM9,2017-10-04,1,29.6,7.9,28.6,3.0,4.2,0.22,0.38,0.025,False,False,False,2017
+Western Buffer,WM2,2017-10-04,1,29.5,7.9,28.3,2.6,4.3,0.25,0.41,0.024,False,False,False,2017
+Deep Bay,DM3,2017-10-06,1,30.2,7.5,20.1,7.5,5.1,0.69,0.99,0.094,False,False,False,2017
+Victoria Harbour,VM1,2017-10-09,1,29.4,8.0,31.9,3.8,4.9,0.04,0.11,0.017,False,False,False,2017
+Victoria Harbour,VM2,2017-10-09,1,29.3,8.0,31.9,3.4,4.6,0.039,0.11,0.015,False,False,False,2017
+Victoria Harbour,VM4,2017-10-09,1,29.3,8.0,31.9,7.3,4.6,0.042,0.11,0.016,False,False,False,2017
+Victoria Harbour,VM5,2017-10-09,1,29.3,7.9,31.3,3.4,5.0,0.097,0.22,0.028,False,False,False,2017
+North Western,NM3,2017-10-11,1,29.8,7.9,26.7,5.0,4.1,0.35,0.54,0.026,False,False,False,2017
+Eastern Buffer,EM1,2017-10-12,1,29.5,7.8,32.1,2.5,5.6,0.04,0.1,0.009,False,False,False,2017
+Eastern Buffer,EM2,2017-10-12,1,29.5,7.8,32.1,2.5,5.6,0.056,0.12,0.011,False,False,False,2017
+Junk Bay,JM4,2017-10-12,1,29.6,7.7,31.9,2.4,5.5,0.054,0.12,0.021,False,False,False,2017
+Southern,SM6,2017-10-13,1,29.4,7.8,31.4,3.0,5.8,0.081,0.17,0.018,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-10-19,1,27.6,7.8,27.8,0.8,7.4,0.087,0.18,0.013,False,False,False,2017
+Mirs Bay,MM15,2017-10-20,1,27.2,7.8,31.9,1.7,6.0,0.014,0.06,0.007,False,False,False,2017
+Port Shelter,PM7,2017-10-27,1,26.3,7.8,32.7,2.5,7.1,0.002,0.01,0.005,False,False,False,2017
+Southern,SM9,2017-11-01,1,25.8,7.9,32.8,2.3,5.0,0.066,0.23,0.026,False,False,False,2017
+Western Buffer,WM2,2017-11-01,1,25.9,7.9,32.9,7.7,5.4,0.062,0.17,0.013,False,False,False,2017
+Victoria Harbour,VM1,2017-11-02,1,24.9,7.9,32.4,2.1,5.9,0.056,0.09,0.014,False,False,False,2017
+Victoria Harbour,VM2,2017-11-02,1,25.5,8.0,32.5,1.9,6.0,0.037,0.08,0.01,False,False,False,2017
+Victoria Harbour,VM4,2017-11-02,1,25.5,7.9,32.4,2.3,5.5,0.033,0.09,0.01,False,False,False,2017
+Victoria Harbour,VM5,2017-11-02,1,25.7,7.9,32.6,3.6,5.1,0.091,0.19,0.015,False,False,False,2017
+Eastern Buffer,EM1,2017-11-03,1,25.2,8.0,32.6,3.1,5.8,0.029,0.06,0.008,False,False,False,2017
+Eastern Buffer,EM2,2017-11-03,1,25.5,8.0,32.8,3.5,5.8,0.012,0.04,0.005,False,False,False,2017
+Junk Bay,JM4,2017-11-03,1,25.3,8.0,32.7,2.4,5.8,0.025,0.05,0.012,False,False,False,2017
+Deep Bay,DM3,2017-11-06,1,23.7,7.6,28.6,14.4,6.2,0.43,0.61,0.084,False,False,False,2017
+North Western,NM3,2017-11-08,1,24.9,7.9,32.5,14.5,5.1,0.12,0.23,0.019,False,False,False,2017
+Southern,SM6,2017-11-09,1,25.0,7.9,33.1,3.8,5.6,0.043,0.08,0.015,False,False,False,2017
+Port Shelter,PM7,2017-11-15,1,24.4,7.9,33.0,0.8,5.5,0.025,0.06,0.012,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-11-17,1,25.1,8.2,31.0,6.6,5.8,0.001,0.01,0.004,True,False,False,2017
+Mirs Bay,MM15,2017-11-22,1,22.9,8.1,32.9,6.3,5.0,0.086,0.11,0.017,False,False,False,2017
+Victoria Harbour,VM1,2017-12-01,1,22.5,7.8,32.4,1.6,5.8,0.22,0.32,0.053,False,False,False,2017
+Victoria Harbour,VM2,2017-12-01,1,22.4,7.8,32.8,2.1,6.1,0.15,0.22,0.031,False,False,False,2017
+Victoria Harbour,VM4,2017-12-01,1,22.5,7.8,32.7,2.3,5.9,0.17,0.26,0.036,False,False,False,2017
+Victoria Harbour,VM5,2017-12-01,1,22.6,7.7,32.7,2.7,5.8,0.16,0.29,0.04,False,False,False,2017
+Deep Bay,DM3,2017-12-04,1,22.3,7.5,29.2,5.2,6.0,0.58,0.89,0.097,False,False,False,2017
+Southern,SM9,2017-12-06,1,22.3,7.8,33.0,4.1,6.0,0.14,0.29,0.027,False,False,False,2017
+Western Buffer,WM2,2017-12-06,1,22.3,7.8,32.9,4.8,6.1,0.14,0.29,0.031,False,False,False,2017
+Mirs Bay,MM15,2017-12-07,1,21.7,7.9,33.1,5.4,6.1,0.067,0.1,0.015,False,False,False,2017
+Tolo Harbour and Channel,TM3,2017-12-09,1,21.2,8.0,32.0,1.2,7.7,0.001,0.02,0.003,True,False,False,2017
+Southern,SM6,2017-12-11,1,21.1,7.9,33.2,2.2,6.9,0.1,0.12,0.017,False,False,False,2017
+Eastern Buffer,EM1,2017-12-14,1,20.3,8.0,33.0,8.3,6.2,0.095,0.11,0.019,False,False,False,2017
+Eastern Buffer,EM2,2017-12-14,1,20.1,8.0,33.0,9.4,6.2,0.084,0.11,0.016,False,False,False,2017
+Junk Bay,JM4,2017-12-14,1,20.6,8.0,33.0,7.6,6.0,0.11,0.14,0.021,False,False,False,2017
+Port Shelter,PM7,2017-12-14,1,20.4,8.0,33.2,8.1,6.0,0.065,0.09,0.014,False,False,False,2017
+North Western,NM3,2017-12-15,1,20.8,8.0,32.8,9.3,6.0,0.17,0.3,0.029,False,False,False,2017
+Deep Bay,DM3,2018-01-03,1,19.2,7.7,27.8,8.6,7.7,0.92,1.17,0.064,False,False,False,2018
+Southern,SM9,2018-01-04,1,18.6,8.2,32.0,10.3,7.0,0.27,0.44,0.032,False,False,False,2018
+Western Buffer,WM2,2018-01-04,1,18.6,8.2,32.0,8.8,6.9,0.25,0.42,0.032,False,False,False,2018
+Victoria Harbour,VM1,2018-01-08,1,18.1,8.0,32.1,7.6,6.7,0.2,0.27,0.033,False,False,False,2018
+Victoria Harbour,VM2,2018-01-08,1,18.2,8.2,32.1,7.6,6.1,0.21,0.31,0.036,False,False,False,2018
+Victoria Harbour,VM4,2018-01-08,1,18.2,8.2,32.0,8.1,6.3,0.23,0.35,0.041,False,False,False,2018
+Victoria Harbour,VM5,2018-01-08,1,18.3,8.2,32.0,6.4,6.3,0.22,0.39,0.037,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-01-10,1,16.8,8.0,31.6,15.1,6.1,0.013,0.08,0.005,False,False,False,2018
+North Western,NM3,2018-01-11,1,16.5,8.0,31.9,6.0,6.6,0.2,0.32,0.027,False,False,False,2018
+Eastern Buffer,EM1,2018-01-12,1,16.0,8.1,32.0,7.0,6.6,0.18,0.22,0.022,False,False,False,2018
+Eastern Buffer,EM2,2018-01-12,1,15.9,8.1,32.2,5.8,6.8,0.16,0.19,0.019,False,False,False,2018
+Junk Bay,JM4,2018-01-12,1,16.2,8.1,32.2,8.7,6.5,0.18,0.22,0.021,False,False,False,2018
+Mirs Bay,MM15,2018-01-17,1,16.6,8.1,32.3,6.7,7.8,0.16,0.17,0.018,False,False,False,2018
+Southern,SM6,2018-01-18,1,17.3,8.2,32.6,8.8,7.3,0.14,0.16,0.015,False,False,False,2018
+Port Shelter,PM7,2018-01-19,1,17.5,8.3,32.3,7.5,8.8,0.027,0.06,0.004,False,False,False,2018
+Southern,SM9,2018-02-01,1,16.1,7.7,32.6,3.0,7.3,0.058,0.15,0.015,False,False,False,2018
+Western Buffer,WM2,2018-02-01,1,16.3,7.7,32.7,2.5,7.6,0.054,0.11,0.003,False,False,False,2018
+Victoria Harbour,VM1,2018-02-02,1,16.1,7.6,32.5,1.6,7.4,0.044,0.1,0.004,False,False,False,2018
+Victoria Harbour,VM2,2018-02-02,1,16.1,7.6,32.5,1.7,7.4,0.069,0.12,0.006,False,False,False,2018
+Victoria Harbour,VM4,2018-02-02,1,16.1,7.6,32.5,1.7,7.4,0.049,0.1,0.005,False,False,False,2018
+Victoria Harbour,VM5,2018-02-02,1,16.0,7.6,32.4,1.6,7.4,0.068,0.15,0.006,False,False,False,2018
+Port Shelter,PM7,2018-02-05,1,14.8,7.7,32.6,5.4,7.7,0.046,0.08,0.009,False,False,False,2018
+Eastern Buffer,EM1,2018-02-07,1,15.1,7.7,32.6,1.5,7.6,0.063,0.11,0.007,False,False,False,2018
+Eastern Buffer,EM2,2018-02-07,1,14.8,7.7,32.3,0.7,7.1,0.055,0.09,0.011,False,False,False,2018
+Junk Bay,JM4,2018-02-07,1,15.0,7.7,32.6,4.1,7.3,0.064,0.11,0.012,False,False,False,2018
+Mirs Bay,MM15,2018-02-09,1,14.7,7.7,32.6,3.2,7.9,0.071,0.11,0.012,False,False,False,2018
+Deep Bay,DM3,2018-02-22,1,18.7,7.2,27.9,6.7,6.2,0.75,0.94,0.066,False,False,False,2018
+North Western,NM3,2018-02-23,1,16.9,8.1,31.0,7.0,7.0,0.22,0.36,0.011,False,False,False,2018
+Southern,SM6,2018-02-24,1,16.9,7.7,32.8,0.5,7.9,0.066,0.11,0.01,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-02-26,1,17.8,7.7,31.5,0.2,8.7,0.03,0.06,0.004,False,False,False,2018
+Deep Bay,DM3,2018-03-01,1,20.6,7.2,26.5,7.5,5.7,0.96,1.15,0.064,False,False,False,2018
+Mirs Bay,MM15,2018-03-02,1,17.1,7.6,32.1,0.8,8.2,0.098,0.12,0.006,False,False,False,2018
+Southern,SM6,2018-03-05,1,18.6,7.7,32.2,0.2,9.6,0.038,0.05,0.004,False,False,False,2018
+North Western,NM3,2018-03-08,1,18.7,8.1,30.6,6.7,6.5,0.24,0.37,0.006,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-03-09,1,18.6,8.2,31.3,6.9,7.8,0.027,0.06,0.001,False,False,True,2018
+Port Shelter,PM7,2018-03-12,1,18.2,7.8,32.4,0.3,10.2,0.001,0.01,0.001,True,False,True,2018
+Eastern Buffer,EM1,2018-03-14,1,17.9,8.2,32.2,6.1,6.8,0.098,0.18,0.017,False,False,False,2018
+Eastern Buffer,EM2,2018-03-14,1,18.0,8.3,32.2,6.8,8.0,0.083,0.17,0.014,False,False,False,2018
+Junk Bay,JM4,2018-03-14,1,18.0,8.2,32.1,6.4,7.0,0.11,0.2,0.019,False,False,False,2018
+Victoria Harbour,VM1,2018-03-15,1,18.0,8.0,32.0,1.2,7.3,0.12,0.24,0.024,False,False,False,2018
+Victoria Harbour,VM2,2018-03-15,1,18.1,8.0,32.0,1.3,6.8,0.12,0.26,0.024,False,False,False,2018
+Victoria Harbour,VM4,2018-03-15,1,18.2,8.0,32.0,1.6,6.2,0.14,0.31,0.032,False,False,False,2018
+Victoria Harbour,VM5,2018-03-15,1,18.5,7.9,31.9,2.1,6.0,0.14,0.34,0.036,False,False,False,2018
+Southern,SM9,2018-03-16,1,18.9,8.1,31.7,1.4,7.0,0.13,0.26,0.013,False,False,False,2018
+Western Buffer,WM2,2018-03-16,1,19.2,8.1,31.6,1.5,7.6,0.14,0.28,0.012,False,False,False,2018
+Southern,SM9,2018-04-04,1,22.8,7.9,30.0,2.1,5.5,0.29,0.46,0.034,False,False,False,2018
+Western Buffer,WM2,2018-04-04,1,22.4,7.9,30.4,2.7,5.8,0.28,0.46,0.025,False,False,False,2018
+Victoria Harbour,VM1,2018-04-06,1,22.7,7.9,33.0,1.3,5.6,0.09,0.19,0.025,False,False,False,2018
+Victoria Harbour,VM2,2018-04-06,1,22.7,7.9,32.1,1.5,5.6,0.15,0.34,0.038,False,False,False,2018
+Victoria Harbour,VM4,2018-04-06,1,22.9,7.9,31.7,1.5,5.8,0.21,0.44,0.073,False,False,False,2018
+Victoria Harbour,VM5,2018-04-06,1,23.1,7.9,31.7,1.5,5.2,0.18,0.44,0.049,False,False,False,2018
+Deep Bay,DM3,2018-04-11,1,25.2,7.6,24.0,21.9,6.2,0.85,0.99,0.038,False,False,False,2018
+North Western,NM3,2018-04-12,1,23.9,8.1,26.4,4.2,6.5,0.5,0.68,0.001,False,False,True,2018
+Mirs Bay,MM15,2018-04-13,1,23.7,8.1,33.4,0.6,6.0,0.001,0.02,0.001,True,False,True,2018
+Eastern Buffer,EM1,2018-04-16,1,22.6,8.1,33.7,1.6,6.2,0.013,0.08,0.007,False,False,False,2018
+Eastern Buffer,EM2,2018-04-16,1,22.7,8.1,33.8,1.4,6.4,0.005,0.06,0.002,False,False,False,2018
+Junk Bay,JM4,2018-04-16,1,22.6,8.1,33.7,1.7,6.0,0.017,0.08,0.007,False,False,False,2018
+Port Shelter,PM7,2018-04-18,1,22.1,8.1,33.6,0.7,6.5,0.001,0.03,0.01,True,False,False,2018
+Tolo Harbour and Channel,TM3,2018-04-20,1,23.4,8.3,31.8,1.8,7.7,0.001,0.04,0.001,True,False,True,2018
+Southern,SM6,2018-04-23,1,23.8,8.2,33.8,1.6,5.8,0.001,0.01,0.001,True,False,True,2018
+Southern,SM9,2018-05-02,1,25.0,8.1,30.9,1.7,5.7,0.26,0.41,0.021,False,False,False,2018
+Western Buffer,WM2,2018-05-02,1,25.3,8.1,31.0,1.6,5.8,0.22,0.36,0.018,False,False,False,2018
+Victoria Harbour,VM1,2018-05-03,1,24.4,8.1,33.2,1.7,6.3,0.069,0.17,0.022,False,False,False,2018
+Victoria Harbour,VM2,2018-05-03,1,24.6,8.1,33.1,2.1,6.1,0.075,0.18,0.02,False,False,False,2018
+Victoria Harbour,VM4,2018-05-03,1,24.8,8.1,32.9,2.0,6.1,0.1,0.24,0.026,False,False,False,2018
+Victoria Harbour,VM5,2018-05-03,1,25.0,8.1,32.3,2.0,5.7,0.16,0.37,0.032,False,False,False,2018
+Eastern Buffer,EM1,2018-05-07,1,24.9,8.2,33.4,2.1,7.0,0.014,0.04,0.007,False,False,False,2018
+Eastern Buffer,EM2,2018-05-07,1,25.1,8.2,33.6,1.2,6.3,0.001,0.02,0.006,True,False,False,2018
+Junk Bay,JM4,2018-05-07,1,25.0,8.2,33.3,1.5,6.6,0.023,0.05,0.008,False,False,False,2018
+Deep Bay,DM3,2018-05-09,1,27.3,7.6,18.0,7.0,6.7,1.3,1.63,0.045,False,False,False,2018
+North Western,NM3,2018-05-10,1,25.5,7.7,28.5,2.9,6.5,0.42,0.56,0.009,False,False,False,2018
+Mirs Bay,MM15,2018-05-14,1,26.1,7.8,33.8,0.3,6.9,0.001,0.01,0.001,True,False,True,2018
+Southern,SM6,2018-05-16,1,28.2,8.1,24.9,1.4,9.1,0.51,0.57,0.001,False,False,True,2018
+Port Shelter,PM7,2018-05-17,1,28.1,7.8,33.5,0.1,6.4,0.001,0.03,0.001,True,False,True,2018
+Tolo Harbour and Channel,TM3,2018-05-21,1,29.9,8.4,32.4,1.0,6.0,0.001,0.02,0.001,True,False,True,2018
+Victoria Harbour,VM1,2018-06-01,1,27.1,7.9,31.7,1.7,5.1,0.15,0.28,0.016,False,False,False,2018
+Victoria Harbour,VM2,2018-06-01,1,27.7,7.9,30.7,1.6,5.4,0.21,0.39,0.016,False,False,False,2018
+Victoria Harbour,VM4,2018-06-01,1,28.1,7.9,30.7,1.8,4.7,0.2,0.39,0.019,False,False,False,2018
+Victoria Harbour,VM5,2018-06-01,1,27.7,7.9,30.5,1.6,4.9,0.22,0.38,0.016,False,False,False,2018
+Southern,SM9,2018-06-04,1,28.1,8.0,29.8,1.5,6.0,0.17,0.24,0.001,False,False,True,2018
+Western Buffer,WM2,2018-06-04,1,27.5,7.9,30.0,1.7,6.2,0.23,0.33,0.008,False,False,False,2018
+North Western,NM3,2018-06-06,1,28.0,7.9,26.0,1.2,4.7,0.45,0.6,0.016,False,False,False,2018
+Eastern Buffer,EM1,2018-06-07,1,27.3,8.0,30.5,1.7,4.6,0.13,0.3,0.026,False,False,False,2018
+Eastern Buffer,EM2,2018-06-07,1,27.5,8.0,31.4,1.2,4.6,0.083,0.2,0.014,False,False,False,2018
+Junk Bay,JM4,2018-06-07,1,27.3,8.0,30.8,1.8,4.9,0.1,0.26,0.02,False,False,False,2018
+Mirs Bay,MM15,2018-06-11,1,29.2,8.1,31.6,0.5,4.8,0.03,0.05,0.001,False,False,True,2018
+Port Shelter,PM7,2018-06-14,1,28.6,8.2,29.8,0.9,6.2,0.026,0.05,0.001,False,False,True,2018
+Deep Bay,DM3,2018-06-15,1,29.0,7.1,14.8,6.9,4.2,0.81,1.51,0.091,False,False,False,2018
+Southern,SM6,2018-06-21,1,29.6,8.2,25.1,2.0,7.3,0.37,0.52,0.007,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-06-27,1,31.3,7.9,26.3,4.6,6.5,0.001,0.05,0.008,True,False,False,2018
+Deep Bay,DM3,2018-07-04,1,30.1,7.4,10.0,21.5,5.4,1.3,1.78,0.16,False,False,False,2018
+Victoria Harbour,VM1,2018-07-05,1,27.4,7.9,27.5,2.0,5.2,0.38,0.51,0.016,False,False,False,2018
+Victoria Harbour,VM2,2018-07-05,1,27.2,8.0,27.7,1.8,4.9,0.49,0.66,0.057,False,False,False,2018
+Victoria Harbour,VM4,2018-07-05,1,27.0,7.9,28.3,2.4,4.8,0.35,0.51,0.021,False,False,False,2018
+Victoria Harbour,VM5,2018-07-05,1,27.7,7.9,27.0,2.2,5.9,0.42,0.58,0.017,False,False,False,2018
+Southern,SM9,2018-07-06,1,28.3,8.0,23.7,2.4,5.3,0.65,0.79,0.022,False,False,False,2018
+Western Buffer,WM2,2018-07-06,1,28.1,7.9,24.0,2.4,4.5,0.62,0.78,0.024,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-07-09,1,28.8,8.2,29.6,1.0,6.0,0.001,0.005,0.006,True,True,False,2018
+North Western,NM3,2018-07-11,1,28.2,8.1,22.8,5.2,6.7,0.59,0.71,0.015,False,False,False,2018
+Eastern Buffer,EM1,2018-07-12,1,26.2,8.1,30.8,2.4,5.8,0.13,0.23,0.015,False,False,False,2018
+Eastern Buffer,EM2,2018-07-12,1,26.5,8.1,30.9,2.3,5.8,0.13,0.23,0.013,False,False,False,2018
+Junk Bay,JM4,2018-07-12,1,26.3,8.1,31.2,1.8,6.9,0.084,0.16,0.008,False,False,False,2018
+Port Shelter,PM7,2018-07-13,1,28.8,8.3,30.1,1.7,5.7,0.017,0.1,0.033,False,False,False,2018
+Southern,SM6,2018-07-16,1,27.4,8.1,31.7,2.9,5.3,0.036,0.08,0.009,False,False,False,2018
+Mirs Bay,MM15,2018-07-23,1,29.5,8.2,31.8,1.6,6.2,0.001,0.01,0.001,True,False,True,2018
+Deep Bay,DM3,2018-08-01,1,31.5,7.3,14.7,12.4,4.6,0.93,1.33,0.083,False,False,False,2018
+Southern,SM9,2018-08-06,1,29.6,8.2,26.8,1.5,6.0,0.22,0.3,0.006,False,False,False,2018
+Western Buffer,WM2,2018-08-06,1,29.1,7.9,25.1,1.1,5.1,0.47,0.61,0.018,False,False,False,2018
+Victoria Harbour,VM1,2018-08-08,1,28.4,8.1,28.3,1.3,6.4,0.21,0.35,0.005,False,False,False,2018
+Victoria Harbour,VM2,2018-08-08,1,28.8,8.2,27.6,1.1,6.9,0.21,0.35,0.006,False,False,False,2018
+Victoria Harbour,VM4,2018-08-08,1,28.7,8.2,27.6,1.9,6.1,0.21,0.39,0.007,False,False,False,2018
+Victoria Harbour,VM5,2018-08-08,1,28.8,8.2,27.4,1.4,7.3,0.23,0.42,0.008,False,False,False,2018
+Eastern Buffer,EM1,2018-08-09,1,27.6,8.1,29.8,2.0,5.6,0.18,0.32,0.009,False,False,False,2018
+Eastern Buffer,EM2,2018-08-09,1,27.7,8.1,30.0,1.8,6.4,0.14,0.26,0.002,False,False,False,2018
+Junk Bay,JM4,2018-08-09,1,28.3,8.3,30.0,1.4,7.6,0.05,0.13,0.004,False,False,False,2018
+North Western,NM3,2018-08-15,1,28.7,7.8,24.8,8.2,4.4,0.56,0.77,0.038,False,False,False,2018
+Mirs Bay,MM15,2018-08-16,1,29.0,8.2,31.3,0.1,5.0,0.014,0.03,0.007,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-08-17,1,28.7,8.6,20.6,1.6,9.1,0.11,0.17,0.017,False,False,False,2018
+Port Shelter,PM7,2018-08-20,1,29.4,8.1,30.8,0.3,5.9,0.006,0.03,0.006,False,False,False,2018
+Southern,SM6,2018-08-23,1,28.6,8.2,28.3,1.3,7.8,0.16,0.23,0.004,False,False,False,2018
+Victoria Harbour,VM1,2018-09-03,1,26.6,7.8,28.1,1.1,5.5,0.2,0.35,0.031,False,False,False,2018
+Victoria Harbour,VM2,2018-09-03,1,26.3,7.8,28.1,1.1,5.4,0.34,0.59,0.046,False,False,False,2018
+Victoria Harbour,VM4,2018-09-03,1,26.2,7.8,28.5,1.4,4.8,0.26,0.44,0.037,False,False,False,2018
+Victoria Harbour,VM5,2018-09-03,1,26.4,7.8,27.8,1.7,5.8,0.33,0.6,0.042,False,False,False,2018
+Southern,SM9,2018-09-05,1,26.8,7.9,24.2,4.0,4.5,0.63,0.83,0.036,False,False,False,2018
+Western Buffer,WM2,2018-09-05,1,26.9,7.9,22.4,2.9,5.0,0.38,0.52,0.024,False,False,False,2018
+North Western,NM3,2018-09-06,1,28.2,7.9,21.0,4.3,6.1,0.48,0.63,0.027,False,False,False,2018
+Eastern Buffer,EM1,2018-09-07,1,26.0,8.2,29.8,2.5,6.2,0.18,0.27,0.014,False,False,False,2018
+Eastern Buffer,EM2,2018-09-07,1,26.7,8.2,29.2,2.2,6.6,0.26,0.39,0.008,False,False,False,2018
+Junk Bay,JM4,2018-09-07,1,26.1,8.1,30.0,2.2,6.6,0.19,0.28,0.008,False,False,False,2018
+Deep Bay,DM3,2018-09-10,1,28.3,7.4,17.4,17.1,5.4,0.88,1.27,0.031,False,False,False,2018
+Southern,SM6,2018-09-14,1,27.0,8.1,29.4,5.1,6.0,0.15,0.21,0.008,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-09-19,1,28.9,8.6,22.6,1.3,7.7,0.018,0.06,0.007,False,False,False,2018
+Mirs Bay,MM15,2018-09-21,1,28.7,8.4,31.0,0.7,6.8,0.001,0.005,0.005,True,True,False,2018
+Port Shelter,PM7,2018-09-24,1,29.1,8.5,30.2,0.2,5.1,0.001,0.005,0.005,True,True,False,2018
+Southern,SM9,2018-10-03,1,27.5,8.1,30.3,4.6,5.3,0.27,0.41,0.026,False,False,False,2018
+Western Buffer,WM2,2018-10-03,1,27.5,8.1,29.0,2.1,6.2,0.38,0.52,0.027,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-10-05,1,27.9,8.4,28.9,0.4,6.4,0.001,0.03,0.003,True,False,False,2018
+Deep Bay,DM3,2018-10-08,1,27.9,7.6,22.7,6.2,3.4,0.95,1.2,0.087,False,False,False,2018
+Mirs Bay,MM15,2018-10-10,1,27.2,8.3,32.0,0.5,6.4,0.001,0.005,0.006,True,True,False,2018
+Port Shelter,PM7,2018-10-11,1,25.8,8.3,32.2,0.3,5.5,0.006,0.05,0.007,False,False,False,2018
+Victoria Harbour,VM1,2018-10-14,1,26.6,7.9,32.5,4.6,5.6,0.049,0.13,0.016,False,False,False,2018
+Victoria Harbour,VM2,2018-10-14,1,26.6,8.0,32.5,6.0,5.8,0.052,0.14,0.016,False,False,False,2018
+Victoria Harbour,VM4,2018-10-14,1,26.7,7.9,32.2,5.3,5.9,0.083,0.22,0.016,False,False,False,2018
+Victoria Harbour,VM5,2018-10-14,1,26.7,7.9,31.9,4.3,4.5,0.098,0.26,0.024,False,False,False,2018
+North Western,NM3,2018-10-15,1,26.8,8.2,29.0,4.9,6.1,0.3,0.46,0.028,False,False,False,2018
+Eastern Buffer,EM1,2018-10-18,1,26.0,7.9,32.2,1.9,4.9,0.054,0.13,0.009,False,False,False,2018
+Eastern Buffer,EM2,2018-10-18,1,25.7,7.9,32.2,1.8,4.6,0.036,0.1,0.009,False,False,False,2018
+Junk Bay,JM4,2018-10-18,1,25.7,7.9,32.4,2.3,5.1,0.038,0.09,0.015,False,False,False,2018
+Southern,SM6,2018-10-25,1,26.2,8.0,32.9,1.4,6.4,0.012,0.05,0.009,False,False,False,2018
+Southern,SM9,2018-11-01,1,25.0,7.9,32.4,3.7,5.8,0.066,0.2,0.014,False,False,False,2018
+Western Buffer,WM2,2018-11-01,1,24.8,7.9,32.7,1.5,5.4,0.048,0.2,0.015,False,False,False,2018
+Victoria Harbour,VM1,2018-11-02,1,24.9,7.9,32.7,2.9,5.2,0.024,0.07,0.01,False,False,False,2018
+Victoria Harbour,VM2,2018-11-02,1,24.9,7.9,32.6,2.2,4.7,0.036,0.09,0.012,False,False,False,2018
+Victoria Harbour,VM4,2018-11-02,1,25.0,7.9,32.6,2.5,5.7,0.048,0.12,0.012,False,False,False,2018
+Victoria Harbour,VM5,2018-11-02,1,25.1,7.9,32.5,2.6,5.8,0.066,0.15,0.014,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-11-05,1,24.5,8.0,31.0,0.8,6.3,0.001,0.02,0.005,True,False,False,2018
+Deep Bay,DM3,2018-11-07,1,25.5,7.7,27.5,3.9,6.1,0.83,1.03,0.084,False,False,False,2018
+North Western,NM3,2018-11-08,1,25.1,8.0,31.2,5.4,6.3,0.14,0.19,0.009,False,False,False,2018
+Southern,SM6,2018-11-14,1,24.7,7.9,33.1,2.6,6.6,0.007,0.03,0.009,False,False,False,2018
+Port Shelter,PM7,2018-11-15,1,24.4,7.9,32.9,1.2,6.0,0.001,0.02,0.01,True,False,False,2018
+Mirs Bay,MM15,2018-11-19,1,23.9,7.8,33.0,1.5,6.0,0.009,0.04,0.013,False,False,False,2018
+Eastern Buffer,EM1,2018-11-23,1,23.6,7.8,32.9,1.6,5.7,0.044,0.11,0.017,False,False,False,2018
+Eastern Buffer,EM2,2018-11-23,1,23.7,7.8,33.0,1.8,5.3,0.051,0.12,0.018,False,False,False,2018
+Junk Bay,JM4,2018-11-23,1,23.5,7.8,32.9,1.8,5.7,0.049,0.12,0.017,False,False,False,2018
+Eastern Buffer,EM1,2018-12-01,1,22.9,7.8,32.7,2.1,5.3,0.11,0.23,0.028,False,False,False,2018
+Eastern Buffer,EM2,2018-12-01,1,23.0,7.8,32.9,2.4,5.7,0.081,0.18,0.02,False,False,False,2018
+Junk Bay,JM4,2018-12-01,1,22.9,7.7,32.7,1.9,5.6,0.039,0.17,0.004,False,False,False,2018
+Southern,SM9,2018-12-03,1,23.6,7.8,31.9,2.8,4.7,0.18,0.33,0.022,False,False,False,2018
+Western Buffer,WM2,2018-12-03,1,23.5,7.8,31.9,1.6,5.9,0.15,0.34,0.006,False,False,False,2018
+Victoria Harbour,VM1,2018-12-05,1,23.4,7.7,32.4,1.8,5.5,0.15,0.32,0.039,False,False,False,2018
+Victoria Harbour,VM2,2018-12-05,1,23.3,7.7,32.7,1.8,5.3,0.11,0.25,0.031,False,False,False,2018
+Victoria Harbour,VM4,2018-12-05,1,23.3,7.7,32.6,2.0,5.6,0.11,0.28,0.029,False,False,False,2018
+North Western,NM3,2018-12-06,1,23.7,7.9,29.8,3.6,5.8,0.34,0.53,0.028,False,False,False,2018
+Tolo Harbour and Channel,TM3,2018-12-07,1,23.3,8.2,30.3,0.7,7.7,0.005,0.05,0.004,False,False,False,2018
+Deep Bay,DM3,2018-12-08,1,22.3,7.0,24.5,7.9,4.7,1.1,1.36,0.1,False,False,False,2018
+Southern,SM6,2018-12-12,1,20.9,8.0,33.2,7.5,4.4,0.001,0.02,0.009,True,False,False,2018
+Port Shelter,PM7,2018-12-14,1,19.8,8.0,33.5,3.4,4.0,0.001,0.01,0.008,True,False,False,2018
+Mirs Bay,MM15,2018-12-17,1,20.7,8.1,33.4,3.8,5.4,0.013,0.03,0.009,False,False,False,2018
+Victoria Harbour,VM5,2018-12-28,1,21.5,7.9,32.8,3.2,6.6,0.088,0.23,0.026,False,False,False,2018
+Victoria Harbour,VM1,2019-01-02,1,19.2,7.9,33.3,1.8,6.2,0.077,0.12,0.018,False,False,False,2019
+Victoria Harbour,VM2,2019-01-02,1,19.2,8.0,33.3,2.2,6.3,0.067,0.11,0.017,False,False,False,2019
+Victoria Harbour,VM4,2019-01-02,1,18.8,8.0,33.1,2.6,6.5,0.073,0.13,0.02,False,False,False,2019
+Victoria Harbour,VM5,2019-01-02,1,18.9,8.0,33.2,2.8,6.3,0.076,0.14,0.021,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-01-03,1,18.3,8.0,32.6,1.1,6.5,0.001,0.04,0.004,True,False,False,2019
+Southern,SM9,2019-01-04,1,19.1,8.1,33.3,6.2,6.4,0.074,0.14,0.018,False,False,False,2019
+Western Buffer,WM2,2019-01-04,1,19.1,8.0,33.2,27.5,6.8,0.077,0.16,0.019,False,False,False,2019
+Deep Bay,DM3,2019-01-09,1,18.4,7.6,28.3,9.2,6.5,0.84,1.04,0.082,False,False,False,2019
+Southern,SM6,2019-01-10,1,18.6,8.0,32.5,2.8,6.8,0.13,0.15,0.017,False,False,False,2019
+Eastern Buffer,EM1,2019-01-16,1,18.5,8.0,32.1,8.2,7.0,0.14,0.16,0.022,False,False,False,2019
+Eastern Buffer,EM2,2019-01-16,1,18.2,8.0,32.0,0.3,7.0,0.14,0.16,0.02,False,False,False,2019
+Junk Bay,JM4,2019-01-16,1,18.5,8.0,32.1,0.3,6.7,0.16,0.18,0.02,False,False,False,2019
+Mirs Bay,MM15,2019-01-17,1,18.0,8.0,31.7,1.2,7.3,0.17,0.18,0.02,False,False,False,2019
+Port Shelter,PM7,2019-01-18,1,18.2,8.0,32.0,0.9,6.6,0.15,0.17,0.018,False,False,False,2019
+North Western,NM3,2019-01-23,1,18.6,7.9,31.1,5.1,6.6,0.32,0.48,0.019,False,False,False,2019
+Southern,SM9,2019-02-08,1,20.2,8.0,30.0,1.1,7.7,0.31,0.41,0.012,False,False,False,2019
+Western Buffer,WM2,2019-02-08,1,20.2,8.0,29.8,1.7,7.8,0.32,0.41,0.011,False,False,False,2019
+Port Shelter,PM7,2019-02-11,1,19.1,8.1,31.7,0.2,7.9,0.001,0.02,0.001,True,False,True,2019
+Victoria Harbour,VM1,2019-02-13,1,19.4,7.9,31.7,0.5,7.0,0.11,0.22,0.016,False,False,False,2019
+Victoria Harbour,VM2,2019-02-13,1,19.3,8.0,32.1,0.8,6.7,0.098,0.19,0.011,False,False,False,2019
+Victoria Harbour,VM4,2019-02-13,1,19.3,8.0,32.0,1.0,6.7,0.1,0.21,0.02,False,False,False,2019
+Victoria Harbour,VM5,2019-02-13,1,19.5,8.0,31.9,0.6,6.6,0.11,0.25,0.012,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-02-14,1,21.3,8.1,31.7,0.3,7.3,0.015,0.06,0.001,False,False,True,2019
+Mirs Bay,MM15,2019-02-15,1,19.3,8.1,32.5,0.3,7.9,0.008,0.02,0.001,False,False,True,2019
+Eastern Buffer,EM1,2019-02-16,1,20.2,8.1,32.7,0.5,7.7,0.002,0.03,0.001,False,False,True,2019
+Eastern Buffer,EM2,2019-02-16,1,20.0,8.1,32.7,0.6,8.1,0.02,0.05,0.001,False,False,True,2019
+Junk Bay,JM4,2019-02-16,1,19.8,8.1,32.6,0.6,7.8,0.026,0.05,0.001,False,False,True,2019
+Southern,SM6,2019-02-20,1,20.1,8.1,32.5,0.3,7.2,0.004,0.03,0.001,False,False,True,2019
+North Western,NM3,2019-02-22,1,21.1,8.0,28.4,2.5,7.3,0.36,0.49,0.009,False,False,False,2019
+Deep Bay,DM3,2019-02-23,1,21.5,7.5,23.6,9.5,5.8,0.89,1.08,0.072,False,False,False,2019
+Victoria Harbour,VM1,2019-03-01,1,19.7,8.0,32.7,0.3,7.1,0.045,0.1,0.011,False,False,False,2019
+Victoria Harbour,VM2,2019-03-01,1,19.7,8.1,32.7,0.4,7.3,0.044,0.1,0.001,False,False,True,2019
+Victoria Harbour,VM4,2019-03-01,1,19.8,8.1,32.5,0.5,7.2,0.059,0.12,0.014,False,False,False,2019
+Victoria Harbour,VM5,2019-03-01,1,20.0,8.0,32.4,0.5,6.9,0.071,0.14,0.015,False,False,False,2019
+North Western,NM3,2019-03-04,1,21.3,8.2,24.7,1.0,7.8,0.66,0.77,0.013,False,False,False,2019
+Port Shelter,PM7,2019-03-06,1,20.5,8.2,32.0,0.2,8.2,0.007,0.05,0.009,False,False,False,2019
+Deep Bay,DM3,2019-03-08,1,20.3,7.8,23.0,6.5,6.2,0.85,1.07,0.066,False,False,False,2019
+Southern,SM6,2019-03-15,1,20.8,8.2,33.5,1.0,6.4,0.022,0.05,0.002,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-03-18,1,20.5,8.0,30.2,0.6,7.1,0.004,0.01,0.001,False,False,True,2019
+Mirs Bay,MM15,2019-03-20,1,22.6,7.9,34.2,0.4,5.7,0.001,0.005,0.001,True,True,True,2019
+Eastern Buffer,EM1,2019-03-22,1,21.8,7.8,32.9,0.6,4.5,0.084,0.25,0.025,False,False,False,2019
+Eastern Buffer,EM2,2019-03-22,1,21.9,7.9,33.5,0.5,6.8,0.032,0.12,0.017,False,False,False,2019
+Junk Bay,JM4,2019-03-22,1,21.8,7.9,33.4,0.6,4.5,0.048,0.14,0.016,False,False,False,2019
+Southern,SM9,2019-03-25,1,21.4,7.8,31.1,2.7,7.3,0.19,0.34,0.022,False,False,False,2019
+Western Buffer,WM2,2019-03-25,1,21.5,7.8,31.2,1.5,5.4,0.17,0.32,0.021,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-04-01,1,21.6,8.0,31.3,1.2,4.3,0.012,0.04,0.001,False,False,True,2019
+North Western,NM3,2019-04-03,1,22.8,7.8,26.5,2.4,6.0,0.56,0.76,0.022,False,False,False,2019
+Port Shelter,PM7,2019-04-04,1,21.4,7.9,33.5,0.3,4.8,0.001,0.02,0.008,True,False,False,2019
+Southern,SM6,2019-04-08,1,24.9,7.9,30.1,0.7,5.7,0.29,0.39,0.015,False,False,False,2019
+Southern,SM9,2019-04-10,1,24.3,7.9,29.7,0.6,5.8,0.31,0.42,0.014,False,False,False,2019
+Western Buffer,WM2,2019-04-10,1,23.9,7.9,29.7,0.5,4.7,0.32,0.43,0.02,False,False,False,2019
+Victoria Harbour,VM1,2019-04-11,1,23.6,7.9,32.9,0.6,6.0,0.092,0.15,0.016,False,False,False,2019
+Victoria Harbour,VM2,2019-04-11,1,24.0,7.9,32.0,0.4,6.0,0.19,0.34,0.011,False,False,False,2019
+Victoria Harbour,VM4,2019-04-11,1,24.3,7.9,31.3,0.3,6.6,0.27,0.49,0.042,False,False,False,2019
+Victoria Harbour,VM5,2019-04-11,1,24.0,7.9,31.5,0.3,5.6,0.25,0.43,0.018,False,False,False,2019
+Eastern Buffer,EM1,2019-04-13,1,23.5,8.3,32.8,0.2,6.9,0.058,0.08,0.012,False,False,False,2019
+Eastern Buffer,EM2,2019-04-13,1,23.5,8.3,32.8,0.1,7.1,0.031,0.04,0.012,False,False,False,2019
+Junk Bay,JM4,2019-04-13,1,23.5,8.3,32.8,0.2,7.1,0.082,0.1,0.009,False,False,False,2019
+Mirs Bay,MM15,2019-04-18,1,22.6,7.9,33.6,0.1,5.9,0.001,0.01,0.018,True,False,False,2019
+Deep Bay,DM3,2019-04-24,1,26.3,7.8,9.4,5.1,5.7,1.7,2.09,0.069,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-05-02,1,25.2,7.8,30.8,0.4,6.2,0.002,0.04,0.005,False,False,False,2019
+Port Shelter,PM7,2019-05-03,1,24.3,7.8,31.8,0.3,5.8,0.053,0.08,0.007,False,False,False,2019
+Southern,SM6,2019-05-06,1,24.3,7.8,32.9,2.2,5.9,0.045,0.07,0.011,False,False,False,2019
+Southern,SM9,2019-05-09,1,24.1,7.7,29.3,4.7,6.2,0.31,0.43,0.027,False,False,False,2019
+Western Buffer,WM2,2019-05-09,1,24.0,7.7,29.4,2.7,6.1,0.29,0.43,0.021,False,False,False,2019
+Victoria Harbour,VM1,2019-05-10,1,23.6,7.7,32.3,2.9,5.8,0.08,0.15,0.014,False,False,False,2019
+Victoria Harbour,VM2,2019-05-10,1,23.8,7.7,31.8,1.6,5.2,0.18,0.34,0.039,False,False,False,2019
+Victoria Harbour,VM4,2019-05-10,1,23.8,7.7,31.7,1.7,5.4,0.18,0.34,0.035,False,False,False,2019
+Victoria Harbour,VM5,2019-05-10,1,23.9,7.7,31.8,3.4,5.1,0.16,0.31,0.028,False,False,False,2019
+North Western,NM3,2019-05-15,1,26.0,7.8,23.1,4.4,7.2,0.6,0.67,0.005,False,False,False,2019
+Eastern Buffer,EM1,2019-05-16,1,25.0,7.7,32.5,2.2,5.8,0.078,0.16,0.01,False,False,False,2019
+Eastern Buffer,EM2,2019-05-16,1,25.2,7.7,32.9,1.3,5.6,0.068,0.13,0.008,False,False,False,2019
+Junk Bay,JM4,2019-05-16,1,25.0,7.8,33.0,1.0,5.6,0.067,0.12,0.008,False,False,False,2019
+Mirs Bay,MM15,2019-05-20,1,26.8,7.8,33.1,0.1,6.5,0.001,0.005,0.008,True,True,False,2019
+Deep Bay,DM3,2019-05-23,1,27.8,7.9,16.6,11.9,5.5,0.85,0.97,0.055,False,False,False,2019
+Eastern Buffer,EM1,2019-06-01,1,25.7,8.0,31.2,1.8,5.3,0.097,0.23,0.023,False,False,False,2019
+Eastern Buffer,EM2,2019-06-01,1,25.7,8.0,31.6,4.0,5.6,0.097,0.21,0.025,False,False,False,2019
+Junk Bay,JM4,2019-06-05,1,26.1,7.6,31.5,2.3,4.7,0.11,0.24,0.009,False,False,False,2019
+Victoria Harbour,VM1,2019-06-05,1,27.1,7.6,30.4,1.7,3.5,0.16,0.33,0.02,False,False,False,2019
+Victoria Harbour,VM2,2019-06-05,1,26.9,7.6,30.2,2.0,4.2,0.17,0.36,0.019,False,False,False,2019
+Victoria Harbour,VM4,2019-06-05,1,27.0,7.6,29.2,1.8,4.2,0.22,0.46,0.024,False,False,False,2019
+Victoria Harbour,VM5,2019-06-05,1,26.5,7.5,29.0,2.1,3.7,0.22,0.46,0.026,False,False,False,2019
+Southern,SM9,2019-06-06,1,27.8,7.7,24.8,1.8,5.7,0.43,0.56,0.018,False,False,False,2019
+Western Buffer,WM2,2019-06-06,1,27.4,7.6,25.4,1.7,5.4,0.36,0.51,0.015,False,False,False,2019
+Mirs Bay,MM15,2019-06-10,1,27.5,7.7,33.2,0.2,5.8,0.001,0.01,0.007,True,False,False,2019
+North Western,NM3,2019-06-20,1,28.6,7.5,15.9,2.9,4.6,0.86,1.01,0.012,False,False,False,2019
+Deep Bay,DM3,2019-06-24,1,29.7,7.7,8.0,9.4,5.8,1.3,1.42,0.08,False,False,False,2019
+Southern,SM6,2019-06-24,1,28.8,7.8,22.2,1.3,6.4,0.4,0.45,0.004,False,False,False,2019
+Port Shelter,PM7,2019-06-26,1,27.8,7.8,29.6,0.4,5.7,0.018,0.04,0.001,False,False,True,2019
+Tolo Harbour and Channel,TM3,2019-06-28,1,28.3,7.7,30.8,0.8,5.7,0.001,0.02,0.001,True,False,True,2019
+North Western,NM3,2019-07-03,1,32.0,8.7,17.4,15.5,4.9,0.39,0.46,0.014,False,False,False,2019
+Port Shelter,PM7,2019-07-04,1,32.9,9.1,20.4,6.4,5.7,0.13,0.14,0.008,False,False,False,2019
+Eastern Buffer,EM1,2019-07-10,1,30.8,8.6,22.3,12.9,5.2,0.27,0.38,0.003,False,False,False,2019
+Eastern Buffer,EM2,2019-07-10,1,30.9,8.6,21.7,8.0,4.6,0.34,0.45,0.006,False,False,False,2019
+Junk Bay,JM4,2019-07-10,1,30.1,8.6,24.0,14.3,5.1,0.23,0.32,0.001,False,False,True,2019
+Tolo Harbour and Channel,TM3,2019-07-11,1,32.1,8.8,24.6,12.6,6.1,0.046,0.1,0.007,False,False,False,2019
+Southern,SM6,2019-07-15,1,29.8,8.1,18.8,3.6,7.3,0.43,0.49,0.015,False,False,False,2019
+Mirs Bay,MM15,2019-07-17,1,28.5,7.7,32.8,2.1,6.0,0.001,0.01,0.001,True,False,True,2019
+Deep Bay,DM3,2019-07-19,1,30.7,8.0,10.3,5.3,5.7,1.2,1.59,0.12,False,False,False,2019
+Southern,SM9,2019-07-24,1,28.5,8.1,25.6,3.9,9.5,0.15,0.22,0.004,False,False,False,2019
+Western Buffer,WM2,2019-07-24,1,26.9,7.7,27.4,2.0,7.0,0.21,0.3,0.003,False,False,False,2019
+Victoria Harbour,VM1,2019-07-25,1,27.3,8.3,28.5,13.7,9.5,0.14,0.21,0.001,False,False,True,2019
+Victoria Harbour,VM2,2019-07-25,1,27.3,8.4,28.2,13.1,8.7,0.18,0.28,0.003,False,False,False,2019
+Victoria Harbour,VM4,2019-07-25,1,27.3,8.3,28.2,13.0,8.4,0.16,0.25,0.002,False,False,False,2019
+Victoria Harbour,VM5,2019-07-25,1,27.3,8.3,28.0,15.4,7.5,0.17,0.26,0.004,False,False,False,2019
+Deep Bay,DM3,2019-08-02,1,27.3,7.7,15.4,8.6,5.0,0.72,1.2,0.099,False,False,False,2019
+Eastern Buffer,EM1,2019-08-07,1,28.3,8.1,30.7,13.8,5.3,0.055,0.11,0.001,False,False,True,2019
+Eastern Buffer,EM2,2019-08-07,1,28.5,8.2,30.3,15.0,6.7,0.029,0.05,0.001,False,False,True,2019
+Junk Bay,JM4,2019-08-07,1,28.8,8.2,30.1,10.9,7.0,0.043,0.09,0.004,False,False,False,2019
+Victoria Harbour,VM1,2019-08-08,1,28.1,7.9,30.0,13.6,4.7,0.07,0.16,0.012,False,False,False,2019
+Victoria Harbour,VM2,2019-08-08,1,28.1,7.9,29.5,14.7,4.4,0.15,0.37,0.021,False,False,False,2019
+Victoria Harbour,VM4,2019-08-08,1,28.1,7.9,29.2,12.0,4.4,0.16,0.41,0.027,False,False,False,2019
+Victoria Harbour,VM5,2019-08-08,1,28.1,7.9,28.8,12.1,4.3,0.17,0.46,0.029,False,False,False,2019
+Southern,SM9,2019-08-09,1,28.6,7.9,24.8,15.5,4.8,0.36,0.52,0.021,False,False,False,2019
+Western Buffer,WM2,2019-08-09,1,28.8,7.9,25.2,15.3,4.8,0.38,0.57,0.023,False,False,False,2019
+Southern,SM6,2019-08-16,1,29.1,8.3,27.5,3.0,7.2,0.17,0.26,0.001,False,False,True,2019
+North Western,NM3,2019-08-17,1,29.6,8.0,18.9,3.4,5.7,0.76,0.92,0.032,False,False,False,2019
+Port Shelter,PM7,2019-08-19,1,26.5,8.1,33.3,10.2,6.4,0.004,0.04,0.001,False,False,True,2019
+Tolo Harbour and Channel,TM3,2019-08-21,1,29.6,8.4,31.2,10.2,6.8,0.001,0.05,0.001,True,False,True,2019
+Mirs Bay,MM15,2019-08-22,1,30.6,8.5,31.5,11.9,7.0,0.001,0.01,0.001,True,False,True,2019
+North Western,NM3,2019-09-04,1,27.7,7.9,24.8,7.3,5.9,0.34,0.52,0.034,False,False,False,2019
+Southern,SM6,2019-09-06,1,27.9,8.2,30.7,3.9,5.8,0.1,0.19,0.009,False,False,False,2019
+Port Shelter,PM7,2019-09-09,1,30.9,8.3,29.5,1.8,5.7,0.001,0.02,0.001,True,False,True,2019
+Southern,SM9,2019-09-11,1,29.0,8.3,28.6,9.2,6.1,0.18,0.3,0.009,False,False,False,2019
+Western Buffer,WM2,2019-09-11,1,28.8,8.3,28.9,2.7,6.3,0.17,0.28,0.005,False,False,False,2019
+Victoria Harbour,VM2,2019-09-12,1,29.2,8.2,30.3,3.6,5.0,0.14,0.28,0.017,False,False,False,2019
+Victoria Harbour,VM4,2019-09-12,1,29.3,8.2,30.1,4.0,5.1,0.12,0.29,0.009,False,False,False,2019
+Victoria Harbour,VM5,2019-09-12,1,29.3,8.2,29.2,4.0,5.7,0.14,0.35,0.006,False,False,False,2019
+Eastern Buffer,EM1,2019-09-13,1,28.9,8.2,31.3,2.1,6.4,0.076,0.13,0.004,False,False,False,2019
+Eastern Buffer,EM2,2019-09-13,1,29.7,8.3,31.5,0.6,7.2,0.014,0.05,0.001,False,False,True,2019
+Junk Bay,JM4,2019-09-13,1,29.7,8.3,31.5,0.7,7.4,0.019,0.06,0.001,False,False,True,2019
+Victoria Harbour,VM1,2019-09-13,1,28.9,8.2,31.1,2.1,5.7,0.069,0.15,0.001,False,False,True,2019
+Deep Bay,DM3,2019-09-16,1,31.1,7.8,18.0,9.1,4.7,0.73,0.93,0.071,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-09-20,1,31.3,8.4,27.6,3.2,5.9,0.001,0.02,0.006,True,False,False,2019
+Mirs Bay,MM15,2019-09-23,1,28.8,8.3,31.9,2.2,5.2,0.001,0.02,0.001,True,False,True,2019
+Victoria Harbour,VM1,2019-10-03,1,29.4,7.7,32.1,3.9,4.7,0.17,0.38,0.02,False,False,False,2019
+Victoria Harbour,VM2,2019-10-03,1,29.3,7.8,32.2,4.8,5.7,0.15,0.32,0.019,False,False,False,2019
+Victoria Harbour,VM4,2019-10-03,1,29.5,7.8,31.6,5.7,4.3,0.21,0.46,0.026,False,False,False,2019
+Victoria Harbour,VM5,2019-10-03,1,29.4,7.8,31.5,6.0,6.1,0.24,0.52,0.03,False,False,False,2019
+Southern,SM9,2019-10-04,1,29.6,7.8,30.5,4.6,4.9,0.33,0.49,0.018,False,False,False,2019
+Western Buffer,WM2,2019-10-04,1,30.1,7.8,29.2,3.5,5.2,0.42,0.57,0.021,False,False,False,2019
+Eastern Buffer,EM1,2019-10-09,1,28.9,8.0,32.6,6.3,5.9,0.014,0.04,0.007,False,False,False,2019
+Eastern Buffer,EM2,2019-10-09,1,28.8,7.9,32.4,8.2,4.5,0.028,0.08,0.008,False,False,False,2019
+Junk Bay,JM4,2019-10-09,1,28.9,8.0,32.6,9.2,5.6,0.031,0.08,0.008,False,False,False,2019
+North Western,NM3,2019-10-11,1,29.5,7.9,28.8,5.4,5.4,0.25,0.42,0.015,False,False,False,2019
+Deep Bay,DM3,2019-10-16,1,28.6,7.6,24.5,9.1,5.3,0.65,0.83,0.078,False,False,False,2019
+Southern,SM6,2019-10-17,1,28.5,8.0,32.8,4.6,4.9,0.018,0.06,0.008,False,False,False,2019
+Mirs Bay,MM15,2019-10-21,1,28.1,8.0,33.1,4.6,5.2,0.001,0.01,0.005,True,False,False,2019
+Tolo Harbour and Channel,TM3,2019-10-23,1,28.5,8.2,30.5,2.4,6.7,0.001,0.01,0.002,True,False,False,2019
+Port Shelter,PM7,2019-10-24,1,28.0,8.0,32.9,1.2,5.9,0.001,0.005,0.007,True,True,False,2019
+Southern,SM9,2019-11-06,1,26.5,7.9,32.6,2.0,5.8,0.08,0.25,0.02,False,False,False,2019
+Western Buffer,WM2,2019-11-06,1,26.5,7.9,32.6,3.0,6.2,0.075,0.24,0.022,False,False,False,2019
+Southern,SM6,2019-11-08,1,25.7,7.9,33.3,6.7,6.4,0.001,0.03,0.008,True,False,False,2019
+North Western,NM3,2019-11-11,1,26.0,8.0,32.5,4.1,6.1,0.055,0.11,0.006,False,False,False,2019
+Port Shelter,PM7,2019-11-13,1,25.2,8.0,33.4,2.9,6.3,0.001,0.005,0.007,True,True,False,2019
+Deep Bay,DM3,2019-11-14,1,24.8,8.0,29.5,4.3,7.9,0.3,0.38,0.018,False,False,False,2019
+Eastern Buffer,EM1,2019-11-18,1,25.3,8.0,33.1,2.0,6.3,0.04,0.1,0.009,False,False,False,2019
+Eastern Buffer,EM2,2019-11-18,1,25.1,8.0,33.3,2.0,6.0,0.026,0.07,0.01,False,False,False,2019
+Junk Bay,JM4,2019-11-18,1,24.9,7.9,33.1,1.9,4.8,0.047,0.14,0.012,False,False,False,2019
+Victoria Harbour,VM1,2019-11-21,1,24.4,8.0,33.1,3.3,6.1,0.055,0.17,0.01,False,False,False,2019
+Victoria Harbour,VM2,2019-11-21,1,24.6,7.9,33.0,3.0,6.1,0.06,0.19,0.013,False,False,False,2019
+Victoria Harbour,VM4,2019-11-21,1,24.6,7.9,33.0,3.5,6.0,0.057,0.21,0.008,False,False,False,2019
+Victoria Harbour,VM5,2019-11-21,1,24.7,7.9,33.0,4.2,6.5,0.058,0.22,0.013,False,False,False,2019
+Mirs Bay,MM15,2019-11-22,1,24.4,8.0,33.4,2.0,6.3,0.001,0.03,0.008,True,False,False,2019
+Tolo Harbour and Channel,TM3,2019-11-25,1,25.2,8.1,32.1,1.6,8.1,0.001,0.03,0.004,True,False,False,2019
+Victoria Harbour,VM1,2019-12-02,1,23.2,8.1,33.4,2.8,5.7,0.053,0.13,0.017,False,False,False,2019
+Victoria Harbour,VM2,2019-12-02,1,23.3,8.1,33.3,6.0,5.9,0.075,0.18,0.023,False,False,False,2019
+Victoria Harbour,VM4,2019-12-02,1,23.4,8.1,33.2,11.1,6.1,0.075,0.22,0.025,False,False,False,2019
+Victoria Harbour,VM5,2019-12-02,1,23.4,8.1,33.2,19.1,6.5,0.074,0.26,0.025,False,False,False,2019
+Southern,SM9,2019-12-04,1,22.2,8.1,33.4,4.8,6.5,0.041,0.17,0.013,False,False,False,2019
+Western Buffer,WM2,2019-12-04,1,22.5,8.1,33.5,2.9,6.5,0.028,0.17,0.019,False,False,False,2019
+Tolo Harbour and Channel,TM3,2019-12-05,1,21.6,8.1,32.6,3.5,6.2,0.001,0.06,0.005,True,False,False,2019
+Southern,SM6,2019-12-06,1,21.1,8.1,33.5,13.0,6.8,0.041,0.08,0.01,False,False,False,2019
+Eastern Buffer,EM1,2019-12-07,1,20.6,8.2,33.6,3.0,6.8,0.026,0.07,0.011,False,False,False,2019
+Eastern Buffer,EM2,2019-12-07,1,20.5,8.2,33.6,3.5,7.0,0.036,0.08,0.01,False,False,False,2019
+Junk Bay,JM4,2019-12-07,1,20.6,8.2,33.6,3.4,6.8,0.02,0.07,0.01,False,False,False,2019
+Mirs Bay,MM15,2019-12-11,1,19.4,8.2,32.6,2.0,6.7,0.057,0.08,0.012,False,False,False,2019
+North Western,NM3,2019-12-13,1,20.0,8.1,33.0,7.6,6.9,0.11,0.23,0.014,False,False,False,2019
+Deep Bay,DM3,2019-12-14,1,20.0,8.2,29.0,7.4,6.8,0.51,0.59,0.044,False,False,False,2019
+Port Shelter,PM7,2019-12-16,1,19.5,8.2,32.8,0.2,7.1,0.043,0.07,0.008,False,False,False,2019
+Victoria Harbour,VM1,2020-01-02,1,19.5,7.1,32.4,3.6,8.6,0.12,0.19,0.018,False,False,False,2020
+Victoria Harbour,VM2,2020-01-02,1,19.3,8.0,32.1,1.4,5.9,0.17,0.28,0.034,False,False,False,2020
+Victoria Harbour,VM4,2020-01-02,1,19.7,8.0,32.2,1.9,5.4,0.16,0.29,0.032,False,False,False,2020
+Victoria Harbour,VM5,2020-01-02,1,19.6,8.0,32.2,2.4,5.6,0.17,0.31,0.033,False,False,False,2020
+Eastern Buffer,EM1,2020-01-06,1,19.7,8.2,32.3,0.9,7.0,0.13,0.2,0.022,False,False,False,2020
+Eastern Buffer,EM2,2020-01-06,1,19.8,8.2,32.2,1.0,6.6,0.14,0.23,0.022,False,False,False,2020
+Junk Bay,JM4,2020-01-06,1,19.7,8.2,32.4,0.9,6.6,0.11,0.16,0.017,False,False,False,2020
+Southern,SM9,2020-01-06,1,20.3,8.1,32.1,5.9,5.7,0.16,0.46,0.036,False,False,False,2020
+Western Buffer,WM2,2020-01-06,1,20.3,8.0,32.1,2.1,5.8,0.18,0.45,0.036,False,False,False,2020
+Port Shelter,PM7,2020-01-08,1,20.2,8.3,32.5,0.2,6.4,0.02,0.06,0.006,False,False,False,2020
+North Western,NM3,2020-01-10,1,20.6,8.1,30.5,4.7,7.3,0.39,0.58,0.02,False,False,False,2020
+Deep Bay,DM3,2020-01-11,1,21.2,8.1,25.9,7.1,7.1,0.8,0.91,0.062,False,False,False,2020
+Southern,SM6,2020-01-15,1,19.7,8.3,32.5,3.7,5.8,0.028,0.08,0.005,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-01-16,1,20.5,8.3,32.4,1.8,6.3,0.001,0.07,0.004,True,False,False,2020
+Mirs Bay,MM15,2020-01-17,1,19.0,8.2,32.6,2.6,6.4,0.041,0.08,0.004,False,False,False,2020
+Deep Bay,DM3,2020-02-24,1,20.2,8.2,27.5,5.9,6.9,0.53,0.67,0.036,False,False,False,2020
+North Western,NM3,2020-02-24,1,19.3,8.2,30.1,5.6,6.6,0.27,0.4,0.014,False,False,False,2020
+Mirs Bay,MM15,2020-02-26,1,19.6,8.2,33.2,1.1,6.9,0.021,0.05,0.007,False,False,False,2020
+Port Shelter,PM7,2020-02-26,1,20.5,8.4,32.7,0.2,7.6,0.001,0.03,0.005,True,False,False,2020
+Tolo Harbour and Channel,TM3,2020-02-26,1,21.4,8.4,31.6,0.9,7.2,0.017,0.08,0.003,False,False,False,2020
+Eastern Buffer,EM2,2020-02-27,1,19.0,8.3,33.1,2.8,7.1,0.02,0.07,0.003,False,False,False,2020
+Junk Bay,JM4,2020-02-27,1,18.9,8.2,32.8,2.0,6.6,0.048,0.14,0.016,False,False,False,2020
+Southern,SM6,2020-02-27,1,19.2,8.3,33.3,5.5,6.9,0.019,0.06,0.009,False,False,False,2020
+Victoria Harbour,VM5,2020-02-27,1,19.1,8.1,31.9,2.8,7.1,0.11,0.35,0.027,False,False,False,2020
+Western Buffer,WM2,2020-02-27,1,19.1,8.3,32.5,3.9,7.5,0.081,0.19,0.015,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-03-05,1,20.3,8.1,30.9,1.7,6.5,0.035,0.09,0.003,False,False,False,2020
+Victoria Harbour,VM1,2020-03-11,1,19.4,8.2,32.9,1.6,6.4,0.04,0.14,0.017,False,False,False,2020
+Victoria Harbour,VM2,2020-03-11,1,19.3,8.1,32.8,1.5,5.8,0.036,0.12,0.014,False,False,False,2020
+Victoria Harbour,VM4,2020-03-11,1,19.6,8.1,32.4,2.3,7.2,0.057,0.2,0.019,False,False,False,2020
+Victoria Harbour,VM5,2020-03-11,1,19.5,7.7,32.5,1.5,6.1,0.052,0.18,0.019,False,False,False,2020
+Eastern Buffer,EM1,2020-03-12,1,19.2,8.1,33.0,1.2,6.4,0.016,0.06,0.011,False,False,False,2020
+Eastern Buffer,EM2,2020-03-12,1,19.0,8.2,33.1,1.6,6.7,0.009,0.04,0.008,False,False,False,2020
+Junk Bay,JM4,2020-03-12,1,19.2,8.1,33.0,1.7,6.6,0.023,0.08,0.012,False,False,False,2020
+Mirs Bay,MM15,2020-03-18,1,19.5,8.1,32.8,1.0,6.9,0.001,0.05,0.007,True,False,False,2020
+Southern,SM6,2020-03-20,1,20.2,8.2,32.7,2.9,7.0,0.038,0.14,0.012,False,False,False,2020
+Southern,SM9,2020-03-20,1,20.3,7.7,32.2,5.5,6.8,0.094,0.24,0.017,False,False,False,2020
+Deep Bay,DM3,2020-03-25,1,23.1,8.0,22.7,8.2,5.5,0.76,0.92,0.01,False,False,False,2020
+North Western,NM3,2020-03-25,1,21.8,8.0,27.5,6.2,6.4,0.41,0.6,0.011,False,False,False,2020
+Port Shelter,PM7,2020-03-25,1,21.3,8.5,33.1,1.0,7.2,0.016,0.05,0.016,False,False,False,2020
+Western Buffer,WM2,2020-03-25,1,21.1,8.2,31.8,2.2,5.8,0.11,0.27,0.012,False,False,False,2020
+Deep Bay,DM3,2020-04-08,1,21.3,8.0,22.4,7.3,4.3,0.79,1.05,0.07,False,False,False,2020
+Western Buffer,WM2,2020-04-15,1,21.4,7.6,30.9,3.2,6.8,0.2,0.33,0.018,False,False,False,2020
+North Western,NM3,2020-04-16,1,22.4,7.7,22.2,3.3,7.6,0.94,1.04,0.023,False,False,False,2020
+Mirs Bay,MM15,2020-04-22,1,22.6,7.7,33.5,1.2,6.8,0.001,0.03,0.012,True,False,False,2020
+Port Shelter,PM7,2020-04-22,1,23.6,7.7,33.5,1.3,7.4,0.001,0.02,0.01,True,False,False,2020
+Southern,SM6,2020-04-23,1,22.4,7.9,32.3,3.0,6.4,0.091,0.15,0.006,False,False,False,2020
+Southern,SM9,2020-04-23,1,22.4,7.6,30.7,3.5,6.5,0.19,0.32,0.012,False,False,False,2020
+Eastern Buffer,EM1,2020-04-24,1,22.1,7.7,33.4,1.9,6.5,0.001,0.09,0.01,True,False,False,2020
+Eastern Buffer,EM2,2020-04-24,1,22.2,7.8,33.5,5.4,6.9,0.015,0.07,0.017,False,False,False,2020
+Junk Bay,JM4,2020-04-24,1,22.1,7.7,33.3,1.7,7.2,0.001,0.08,0.014,True,False,False,2020
+Victoria Harbour,VM1,2020-04-24,1,22.2,7.6,33.1,2.9,6.5,0.052,0.15,0.012,False,False,False,2020
+Victoria Harbour,VM2,2020-04-24,1,22.2,7.7,32.9,3.2,6.2,0.074,0.18,0.014,False,False,False,2020
+Victoria Harbour,VM4,2020-04-24,1,22.2,7.4,32.8,2.6,5.5,0.078,0.22,0.013,False,False,False,2020
+Victoria Harbour,VM5,2020-04-24,1,22.2,7.6,32.1,3.8,6.2,0.12,0.33,0.007,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-04-29,1,24.5,7.6,32.0,3.0,6.2,0.003,0.04,0.008,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-05-06,1,26.4,7.8,32.6,1.3,6.2,0.014,0.08,0.004,False,False,False,2020
+Deep Bay,DM3,2020-05-08,1,28.7,7.8,19.4,9.8,5.0,0.67,0.84,0.044,False,False,False,2020
+Victoria Harbour,VM1,2020-05-13,1,24.4,7.8,32.9,5.0,6.5,0.083,0.2,0.003,False,False,False,2020
+Victoria Harbour,VM2,2020-05-13,1,25.0,7.8,31.8,1.9,6.3,0.14,0.36,0.017,False,False,False,2020
+Victoria Harbour,VM4,2020-05-13,1,25.0,7.8,31.5,1.5,6.2,0.21,0.48,0.02,False,False,False,2020
+Victoria Harbour,VM5,2020-05-13,1,24.8,7.8,32.1,3.0,6.2,0.13,0.33,0.006,False,False,False,2020
+Eastern Buffer,EM1,2020-05-14,1,25.9,8.1,31.7,1.3,6.4,0.032,0.05,0.004,False,False,False,2020
+Eastern Buffer,EM2,2020-05-14,1,26.1,8.0,31.6,1.3,6.1,0.05,0.07,0.006,False,False,False,2020
+Junk Bay,JM4,2020-05-14,1,25.7,7.9,31.9,3.0,6.2,0.027,0.07,0.005,False,False,False,2020
+Southern,SM9,2020-05-15,1,26.2,7.9,29.8,5.1,6.2,0.22,0.3,0.004,False,False,False,2020
+Western Buffer,WM2,2020-05-15,1,26.2,7.8,30.0,3.2,6.4,0.22,0.33,0.006,False,False,False,2020
+Mirs Bay,MM15,2020-05-20,1,26.4,8.0,33.1,2.5,6.6,0.001,0.04,0.01,True,False,False,2020
+Southern,SM6,2020-05-22,1,26.8,7.9,28.9,1.8,4.9,0.21,0.32,0.013,False,False,False,2020
+Port Shelter,PM7,2020-05-27,1,27.5,8.0,30.8,2.6,6.6,0.04,0.09,0.003,False,False,False,2020
+North Western,NM3,2020-05-29,1,27.8,7.8,22.1,3.7,5.4,0.59,0.79,0.018,False,False,False,2020
+Southern,SM9,2020-06-03,1,27.6,8.0,26.1,5.8,6.0,0.29,0.49,0.008,False,False,False,2020
+Western Buffer,WM2,2020-06-03,1,27.5,7.9,26.1,2.5,6.1,0.38,0.56,0.008,False,False,False,2020
+North Western,NM3,2020-06-05,1,28.6,7.8,17.4,5.9,6.9,0.87,1.04,0.025,False,False,False,2020
+Victoria Harbour,VM1,2020-06-08,1,25.9,7.5,25.6,5.5,4.7,0.29,0.5,0.013,False,False,False,2020
+Victoria Harbour,VM2,2020-06-08,1,25.8,7.7,28.2,1.7,4.5,0.32,0.52,0.003,False,False,False,2020
+Victoria Harbour,VM4,2020-06-08,1,26.3,7.7,26.8,1.6,4.7,0.37,0.59,0.011,False,False,False,2020
+Victoria Harbour,VM5,2020-06-08,1,26.6,7.7,25.2,2.2,4.6,0.41,0.68,0.013,False,False,False,2020
+Deep Bay,DM3,2020-06-11,1,29.4,7.6,4.4,11.7,7.0,1.5,1.78,0.083,False,False,False,2020
+Eastern Buffer,EM1,2020-06-12,1,26.4,7.8,29.8,1.9,6.6,0.19,0.26,0.003,False,False,False,2020
+Eastern Buffer,EM2,2020-06-12,1,26.7,7.9,29.6,1.9,6.3,0.28,0.39,0.01,False,False,False,2020
+Junk Bay,JM4,2020-06-12,1,25.7,7.9,31.0,3.0,6.5,0.16,0.27,0.01,False,False,False,2020
+Southern,SM6,2020-06-17,1,28.9,8.2,14.0,2.9,7.4,0.81,0.89,0.017,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-06-18,1,30.5,8.3,26.6,4.2,6.0,0.001,0.02,0.006,True,False,False,2020
+Port Shelter,PM7,2020-06-19,1,29.6,8.3,27.5,0.9,6.0,0.091,0.15,0.003,False,False,False,2020
+Mirs Bay,MM15,2020-06-22,1,27.8,8.0,32.4,1.6,5.8,0.001,0.02,0.011,True,False,False,2020
+Southern,SM6,2020-07-03,1,29.1,8.5,20.5,1.9,6.8,0.38,0.46,0.015,False,False,False,2020
+Deep Bay,DM3,2020-07-06,1,30.5,7.9,11.8,14.2,6.7,0.95,1.05,0.063,False,False,False,2020
+Southern,SM9,2020-07-10,1,27.4,8.0,25.4,2.2,5.8,0.38,0.52,0.007,False,False,False,2020
+Western Buffer,WM2,2020-07-10,1,27.6,8.1,24.8,8.2,6.7,0.38,0.51,0.012,False,False,False,2020
+Eastern Buffer,EM1,2020-07-11,1,25.7,7.4,30.6,2.7,6.7,0.08,0.17,0.006,False,False,False,2020
+Eastern Buffer,EM2,2020-07-11,1,25.2,8.1,31.8,4.1,7.5,0.062,0.13,0.004,False,False,False,2020
+Junk Bay,JM4,2020-07-11,1,25.6,8.2,30.9,2.6,6.6,0.1,0.19,0.003,False,False,False,2020
+North Western,NM3,2020-07-13,1,30.5,8.0,11.4,4.8,7.2,1.0,1.09,0.022,False,False,False,2020
+Port Shelter,PM7,2020-07-15,1,28.8,8.1,33.2,1.0,5.1,0.001,0.02,0.008,True,False,False,2020
+Victoria Harbour,VM1,2020-07-17,1,27.9,8.4,25.9,2.4,7.5,0.31,0.42,0.005,False,False,False,2020
+Victoria Harbour,VM2,2020-07-17,1,27.4,8.2,25.6,1.8,7.3,0.32,0.42,0.006,False,False,False,2020
+Victoria Harbour,VM4,2020-07-17,1,27.7,8.3,24.5,1.7,6.8,0.36,0.46,0.01,False,False,False,2020
+Victoria Harbour,VM5,2020-07-17,1,27.5,8.4,24.6,1.7,7.5,0.38,0.47,0.009,False,False,False,2020
+Mirs Bay,MM15,2020-07-22,1,28.3,8.3,27.1,2.4,7.1,0.21,0.25,0.005,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-07-22,1,29.1,8.0,33.3,2.8,6.3,0.003,0.04,0.016,False,False,False,2020
+Eastern Buffer,EM2,2020-08-13,1,28.0,7.9,28.7,3.7,6.2,0.18,0.32,0.001,False,False,True,2020
+Junk Bay,JM4,2020-08-13,1,27.8,7.9,29.2,1.6,5.8,0.18,0.34,0.006,False,False,False,2020
+Southern,SM6,2020-08-13,1,28.9,7.8,23.0,1.7,6.3,0.31,0.39,0.01,False,False,False,2020
+Victoria Harbour,VM5,2020-08-13,1,28.7,8.1,26.1,2.1,6.2,0.23,0.37,0.005,False,False,False,2020
+Western Buffer,WM2,2020-08-13,1,28.1,7.7,25.5,2.1,5.7,0.31,0.45,0.009,False,False,False,2020
+Deep Bay,DM3,2020-08-20,1,29.0,7.4,18.3,10.0,5.0,0.75,1.1,0.08,False,False,False,2020
+North Western,NM3,2020-08-20,1,28.0,7.7,24.8,6.8,4.6,0.37,0.58,0.027,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-08-26,1,29.6,8.0,30.9,3.0,6.5,0.001,0.02,0.005,True,False,False,2020
+Eastern Buffer,EM1,2020-08-27,1,28.3,7.9,29.8,1.7,4.9,0.23,0.4,0.026,False,False,False,2020
+Mirs Bay,MM15,2020-08-27,1,28.8,7.9,31.7,1.8,7.4,0.001,0.01,0.012,True,False,False,2020
+Port Shelter,PM7,2020-08-27,1,30.2,8.1,30.7,2.7,5.6,0.001,0.01,0.006,True,False,False,2020
+Victoria Harbour,VM1,2020-08-27,1,28.7,7.8,28.6,1.7,4.9,0.23,0.41,0.026,False,False,False,2020
+Victoria Harbour,VM2,2020-08-27,1,28.6,7.9,28.2,1.2,5.7,0.28,0.52,0.045,False,False,False,2020
+Victoria Harbour,VM4,2020-08-27,1,28.5,7.8,28.8,1.0,4.9,0.22,0.39,0.027,False,False,False,2020
+Southern,SM9,2020-09-07,1,27.2,7.8,30.4,1.8,4.4,0.19,0.33,0.019,False,False,False,2020
+Western Buffer,WM2,2020-09-07,1,27.1,7.8,30.2,1.2,4.9,0.2,0.34,0.017,False,False,False,2020
+Southern,SM6,2020-09-10,1,27.9,7.9,30.5,2.3,6.4,0.13,0.22,0.006,False,False,False,2020
+Eastern Buffer,EM1,2020-09-12,1,27.4,7.8,31.0,2.2,7.1,0.15,0.47,0.035,False,False,False,2020
+Eastern Buffer,EM2,2020-09-12,1,27.5,7.8,31.1,6.4,6.3,0.14,0.43,0.037,False,False,False,2020
+Junk Bay,JM4,2020-09-12,1,28.8,8.0,30.6,2.7,6.4,0.098,0.24,0.015,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-09-16,1,29.4,8.3,20.6,8.2,7.4,0.07,0.1,0.015,False,False,False,2020
+Deep Bay,DM3,2020-09-19,1,29.3,7.4,20.1,11.3,5.4,0.79,1.23,0.092,False,False,False,2020
+Victoria Harbour,VM1,2020-09-21,1,28.8,7.7,30.8,3.8,4.7,0.1,0.22,0.018,False,False,False,2020
+Victoria Harbour,VM2,2020-09-21,1,28.9,7.9,31.1,4.4,4.6,0.079,0.18,0.014,False,False,False,2020
+Victoria Harbour,VM4,2020-09-21,1,28.8,7.9,30.8,6.6,5.3,0.15,0.33,0.025,False,False,False,2020
+Victoria Harbour,VM5,2020-09-21,1,28.7,7.8,30.4,4.7,4.2,0.15,0.34,0.028,False,False,False,2020
+Mirs Bay,MM15,2020-09-23,1,29.7,8.0,32.2,2.7,5.7,0.001,0.02,0.007,True,False,False,2020
+North Western,NM3,2020-09-25,1,29.7,7.8,24.9,4.7,4.8,0.49,0.68,0.035,False,False,False,2020
+Port Shelter,PM7,2020-09-28,1,28.7,8.0,31.5,2.3,5.8,0.005,0.01,0.004,False,False,False,2020
+Victoria Harbour,VM1,2020-10-05,1,29.0,8.0,31.6,3.9,4.9,0.099,0.24,0.023,False,False,False,2020
+Victoria Harbour,VM2,2020-10-05,1,29.1,8.0,31.6,4.2,5.1,0.088,0.22,0.02,False,False,False,2020
+Victoria Harbour,VM4,2020-10-05,1,29.0,8.0,31.0,4.5,5.2,0.11,0.27,0.022,False,False,False,2020
+Victoria Harbour,VM5,2020-10-05,1,29.0,7.9,30.7,4.1,4.5,0.12,0.33,0.026,False,False,False,2020
+North Western,NM3,2020-10-07,1,28.1,7.9,27.3,3.8,5.1,0.3,0.45,0.025,False,False,False,2020
+Southern,SM6,2020-10-08,1,28.3,8.1,32.7,5.2,7.0,0.018,0.06,0.007,False,False,False,2020
+Southern,SM9,2020-10-09,1,28.3,8.0,31.9,4.2,5.2,0.068,0.22,0.018,False,False,False,2020
+Western Buffer,WM2,2020-10-09,1,28.3,8.0,32.3,3.8,5.4,0.039,0.16,0.014,False,False,False,2020
+Eastern Buffer,EM1,2020-10-10,1,28.1,8.1,32.6,4.7,5.3,0.029,0.06,0.01,False,False,False,2020
+Eastern Buffer,EM2,2020-10-10,1,28.1,8.1,32.7,3.5,5.2,0.012,0.03,0.007,False,False,False,2020
+Junk Bay,JM4,2020-10-10,1,28.1,8.1,32.7,5.3,6.5,0.016,0.05,0.007,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-10-16,1,27.0,8.1,27.0,2.8,6.2,0.071,0.2,0.008,False,False,False,2020
+Deep Bay,DM3,2020-10-17,1,26.6,7.9,27.9,9.7,5.8,0.41,0.53,0.066,False,False,False,2020
+Port Shelter,PM7,2020-10-28,1,25.1,8.1,33.3,4.3,5.7,0.001,0.02,0.014,True,False,False,2020
+Mirs Bay,MM15,2020-10-29,1,24.1,8.0,33.4,6.6,5.6,0.065,0.09,0.023,False,False,False,2020
+Victoria Harbour,VM1,2020-11-04,1,24.4,7.7,33.2,4.3,5.6,0.084,0.14,0.016,False,False,False,2020
+Victoria Harbour,VM2,2020-11-04,1,24.4,7.8,33.1,4.7,5.6,0.086,0.14,0.017,False,False,False,2020
+Victoria Harbour,VM4,2020-11-04,1,24.3,7.9,33.1,3.6,6.3,0.086,0.15,0.017,False,False,False,2020
+Victoria Harbour,VM5,2020-11-04,1,24.6,7.9,33.1,5.1,5.6,0.097,0.18,0.02,False,False,False,2020
+Southern,SM9,2020-11-05,1,24.6,7.8,33.0,3.9,5.4,0.1,0.31,0.023,False,False,False,2020
+Western Buffer,WM2,2020-11-05,1,24.6,7.8,32.8,3.4,5.4,0.1,0.26,0.023,False,False,False,2020
+Eastern Buffer,EM1,2020-11-07,1,24.2,7.9,33.0,4.0,5.9,0.091,0.13,0.013,False,False,False,2020
+Eastern Buffer,EM2,2020-11-07,1,24.1,7.9,33.0,3.8,5.7,0.096,0.14,0.015,False,False,False,2020
+Junk Bay,JM4,2020-11-07,1,24.3,7.9,32.9,3.5,5.6,0.094,0.15,0.014,False,False,False,2020
+Southern,SM6,2020-11-09,1,23.7,7.9,32.7,3.9,6.6,0.087,0.1,0.01,False,False,False,2020
+Port Shelter,PM7,2020-11-12,1,23.1,7.8,32.7,4.1,6.4,0.039,0.07,0.004,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-11-13,1,24.6,8.2,30.8,3.0,8.0,0.003,0.02,0.002,False,False,False,2020
+Deep Bay,DM3,2020-11-16,1,23.6,7.8,29.3,9.2,7.0,0.37,0.43,0.047,False,False,False,2020
+North Western,NM3,2020-11-18,1,24.0,7.9,31.4,6.3,5.9,0.18,0.3,0.017,False,False,False,2020
+Mirs Bay,MM15,2020-11-26,1,23.5,8.0,32.2,3.7,6.7,0.061,0.08,0.008,False,False,False,2020
+Deep Bay,DM3,2020-12-02,1,21.5,7.6,28.0,9.5,6.7,0.71,0.86,0.077,False,False,False,2020
+North Western,NM3,2020-12-02,1,22.7,7.7,31.8,5.2,6.1,0.16,0.33,0.023,False,False,False,2020
+Eastern Buffer,EM2,2020-12-03,1,22.2,7.7,32.2,4.4,6.9,0.084,0.13,0.011,False,False,False,2020
+Junk Bay,JM4,2020-12-03,1,21.7,7.8,32.1,8.7,6.1,0.1,0.16,0.011,False,False,False,2020
+Victoria Harbour,VM1,2020-12-03,1,22.1,7.8,32.1,5.2,6.2,0.09,0.15,0.013,False,False,False,2020
+Victoria Harbour,VM2,2020-12-03,1,21.9,7.8,32.3,5.2,6.7,0.1,0.16,0.013,False,False,False,2020
+Victoria Harbour,VM4,2020-12-03,1,22.0,7.8,32.2,9.4,6.2,0.11,0.17,0.013,False,False,False,2020
+Victoria Harbour,VM5,2020-12-03,1,22.3,7.8,32.0,4.0,6.3,0.13,0.21,0.016,False,False,False,2020
+Mirs Bay,MM15,2020-12-09,1,20.4,7.8,31.6,5.7,6.9,0.16,0.19,0.012,False,False,False,2020
+Port Shelter,PM7,2020-12-09,1,20.7,7.8,32.3,3.7,6.3,0.035,0.1,0.008,False,False,False,2020
+Tolo Harbour and Channel,TM3,2020-12-10,1,21.8,7.7,32.1,3.5,6.5,0.029,0.16,0.004,False,False,False,2020
+Southern,SM6,2020-12-17,1,20.0,7.7,31.8,4.7,5.5,0.14,0.2,0.014,False,False,False,2020
+Western Buffer,WM2,2020-12-17,1,20.1,7.7,31.8,11.0,5.9,0.14,0.28,0.019,False,False,False,2020
+Eastern Buffer,EM2,2021-01-06,1,18.1,7.8,31.2,4.4,5.7,0.23,0.29,0.023,False,False,False,2021
+Junk Bay,JM4,2021-01-06,1,18.2,7.8,31.2,7.2,5.5,0.22,0.27,0.022,False,False,False,2021
+Port Shelter,PM7,2021-01-06,1,17.5,7.8,31.2,2.5,6.3,0.049,0.1,0.001,False,False,True,2021
+Victoria Harbour,VM4,2021-01-06,1,18.3,7.8,31.0,4.1,5.6,0.27,0.37,0.033,False,False,False,2021
+Victoria Harbour,VM5,2021-01-06,1,18.4,7.7,31.0,3.1,5.5,0.26,0.41,0.008,False,False,False,2021
+Southern,SM6,2021-01-07,1,18.0,7.8,31.3,4.5,5.9,0.16,0.19,0.008,False,False,False,2021
+Western Buffer,WM2,2021-01-07,1,18.0,7.8,31.1,4.3,5.6,0.24,0.46,0.023,False,False,False,2021
+Mirs Bay,MM15,2021-01-27,1,17.1,8.0,32.0,2.3,5.8,0.067,0.1,0.004,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-01-27,1,18.9,8.0,31.3,3.8,5.6,0.005,0.06,0.003,False,False,False,2021
+Deep Bay,DM3,2021-01-28,1,19.6,8.0,26.6,6.8,5.6,0.31,0.49,0.024,False,False,False,2021
+North Western,NM3,2021-01-28,1,18.4,8.0,30.0,4.0,5.5,0.18,0.28,0.001,False,False,True,2021
+Southern,SM6,2021-02-03,1,17.8,7.9,32.2,3.4,5.9,0.032,0.07,0.004,False,False,False,2021
+Western Buffer,WM2,2021-02-03,1,18.2,7.9,31.5,4.9,5.6,0.062,0.21,0.006,False,False,False,2021
+Mirs Bay,MM15,2021-02-04,1,17.8,7.9,32.1,5.7,6.2,0.015,0.03,0.002,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-02-04,1,20.2,7.8,31.0,4.2,5.5,0.013,0.06,0.004,False,False,False,2021
+North Western,NM3,2021-02-17,1,19.9,8.0,29.2,3.1,5.5,0.18,0.29,0.004,False,False,False,2021
+Southern,SM9,2021-02-19,1,19.1,7.9,31.4,3.1,5.3,0.086,0.22,0.01,False,False,False,2021
+Eastern Buffer,EM1,2021-02-20,1,19.4,7.8,32.5,5.4,5.3,0.06,0.14,0.011,False,False,False,2021
+Eastern Buffer,EM2,2021-02-20,1,19.3,7.8,32.5,5.6,5.3,0.048,0.12,0.009,False,False,False,2021
+Junk Bay,JM4,2021-02-20,1,19.3,7.8,32.6,4.2,5.5,0.047,0.11,0.007,False,False,False,2021
+Victoria Harbour,VM1,2021-02-24,1,19.8,7.7,32.6,2.5,5.1,0.031,0.13,0.01,False,False,False,2021
+Victoria Harbour,VM2,2021-02-24,1,19.8,7.8,32.7,3.5,5.0,0.034,0.14,0.011,False,False,False,2021
+Victoria Harbour,VM4,2021-02-24,1,19.9,7.7,32.6,3.8,5.0,0.047,0.19,0.014,False,False,False,2021
+Victoria Harbour,VM5,2021-02-24,1,19.8,7.7,32.6,3.4,5.0,0.046,0.19,0.014,False,False,False,2021
+Port Shelter,PM7,2021-02-26,1,20.4,7.9,32.4,2.8,5.3,0.001,0.04,0.006,True,False,False,2021
+Deep Bay,DM3,2021-02-27,1,21.6,7.7,24.2,11.2,5.5,0.37,0.52,0.026,False,False,False,2021
+Victoria Harbour,VM1,2021-03-03,1,20.1,7.7,32.7,3.7,4.8,0.034,0.14,0.011,False,False,False,2021
+Victoria Harbour,VM2,2021-03-03,1,20.1,7.7,32.7,3.5,4.9,0.034,0.14,0.01,False,False,False,2021
+Victoria Harbour,VM4,2021-03-03,1,20.2,7.7,32.6,3.9,4.7,0.038,0.15,0.014,False,False,False,2021
+Victoria Harbour,VM5,2021-03-03,1,20.1,7.7,32.7,4.1,4.9,0.04,0.16,0.014,False,False,False,2021
+North Western,NM3,2021-03-04,1,20.5,7.7,30.2,5.0,4.7,0.18,0.36,0.015,False,False,False,2021
+Eastern Buffer,EM1,2021-03-10,1,19.8,7.8,32.9,3.8,5.0,0.02,0.08,0.009,False,False,False,2021
+Eastern Buffer,EM2,2021-03-10,1,19.9,7.8,33.0,2.7,5.3,0.018,0.08,0.009,False,False,False,2021
+Junk Bay,JM4,2021-03-10,1,19.8,7.7,32.9,6.5,5.1,0.023,0.09,0.01,False,False,False,2021
+Southern,SM9,2021-03-12,1,21.0,7.7,32.2,4.5,4.5,0.098,0.34,0.021,False,False,False,2021
+Western Buffer,WM2,2021-03-12,1,20.9,7.7,32.1,4.0,4.6,0.11,0.33,0.019,False,False,False,2021
+Port Shelter,PM7,2021-03-15,1,20.8,7.9,32.7,2.4,6.5,0.001,0.02,0.007,True,False,False,2021
+Tolo Harbour and Channel,TM3,2021-03-17,1,24.3,8.0,30.5,4.5,5.3,0.042,0.22,0.003,False,False,False,2021
+Southern,SM6,2021-03-18,1,22.4,7.9,33.3,2.3,5.0,0.012,0.07,0.008,False,False,False,2021
+Mirs Bay,MM15,2021-03-19,1,22.3,7.9,33.6,2.1,4.6,0.004,0.02,0.007,False,False,False,2021
+Deep Bay,DM3,2021-03-24,1,22.0,7.8,26.1,6.0,5.3,0.39,0.55,0.042,False,False,False,2021
+North Western,NM3,2021-04-08,1,24.6,7.5,28.6,4.5,4.7,0.37,0.51,0.017,False,False,False,2021
+Eastern Buffer,EM1,2021-04-09,1,23.3,7.5,33.6,2.7,4.7,0.009,0.05,0.011,False,False,False,2021
+Eastern Buffer,EM2,2021-04-09,1,23.2,7.5,33.6,2.7,4.6,0.008,0.05,0.009,False,False,False,2021
+Junk Bay,JM4,2021-04-09,1,23.2,7.5,33.6,2.6,4.4,0.013,0.05,0.009,False,False,False,2021
+Victoria Harbour,VM1,2021-04-12,1,23.7,7.5,33.3,2.9,4.7,0.069,0.14,0.023,False,False,False,2021
+Victoria Harbour,VM2,2021-04-12,1,23.5,7.5,33.3,4.4,4.7,0.05,0.14,0.017,False,False,False,2021
+Victoria Harbour,VM4,2021-04-12,1,23.7,7.5,33.2,3.0,4.4,0.059,0.19,0.02,False,False,False,2021
+Victoria Harbour,VM5,2021-04-12,1,23.6,7.5,33.1,3.4,4.7,0.068,0.23,0.022,False,False,False,2021
+Port Shelter,PM7,2021-04-14,1,24.4,7.5,33.5,4.6,4.8,0.001,0.03,0.008,True,False,False,2021
+Southern,SM9,2021-04-15,1,24.3,7.5,32.1,4.7,4.8,0.16,0.31,0.017,False,False,False,2021
+Western Buffer,WM2,2021-04-15,1,23.9,7.5,33.0,3.6,4.8,0.063,0.2,0.016,False,False,False,2021
+Deep Bay,DM3,2021-04-16,1,25.4,7.8,26.4,5.9,5.3,0.15,0.39,0.042,False,False,False,2021
+Southern,SM6,2021-04-21,1,23.5,7.7,33.9,15.6,4.5,0.004,0.04,0.009,False,False,False,2021
+Mirs Bay,MM15,2021-04-22,1,24.9,7.6,33.6,4.2,4.9,0.002,0.03,0.01,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-04-23,1,25.8,7.6,31.9,3.0,4.6,0.038,0.19,0.008,False,False,False,2021
+Victoria Harbour,VM1,2021-05-03,1,24.5,7.4,33.2,4.3,4.7,0.072,0.2,0.017,False,False,False,2021
+Victoria Harbour,VM2,2021-05-03,1,24.5,7.4,33.2,3.4,4.6,0.061,0.17,0.016,False,False,False,2021
+Victoria Harbour,VM4,2021-05-03,1,24.5,7.4,33.2,3.5,4.6,0.063,0.17,0.018,False,False,False,2021
+Victoria Harbour,VM5,2021-05-03,1,24.6,7.4,32.7,3.7,4.5,0.097,0.27,0.023,False,False,False,2021
+Southern,SM9,2021-05-06,1,25.4,7.5,30.5,2.6,4.4,0.21,0.34,0.005,False,False,False,2021
+Western Buffer,WM2,2021-05-06,1,25.3,7.5,32.0,2.8,4.2,0.12,0.24,0.01,False,False,False,2021
+Eastern Buffer,EM1,2021-05-10,1,26.1,7.6,32.5,3.5,4.8,0.047,0.12,0.003,False,False,False,2021
+Eastern Buffer,EM2,2021-05-10,1,25.8,7.6,32.9,5.3,4.7,0.042,0.11,0.005,False,False,False,2021
+Junk Bay,JM4,2021-05-10,1,25.6,7.5,33.2,3.1,4.6,0.043,0.12,0.003,False,False,False,2021
+Southern,SM6,2021-05-12,1,28.3,7.7,27.8,3.5,4.7,0.24,0.3,0.001,False,False,True,2021
+North Western,NM3,2021-05-13,1,28.3,7.5,21.6,6.3,4.8,0.39,0.55,0.017,False,False,False,2021
+Deep Bay,DM3,2021-05-17,1,30.2,7.5,14.1,12.2,4.8,0.58,0.74,0.034,False,False,False,2021
+Port Shelter,PM7,2021-05-20,1,29.2,7.5,33.7,3.3,4.3,0.001,0.04,0.006,True,False,False,2021
+Tolo Harbour and Channel,TM3,2021-05-21,1,28.8,7.5,32.9,4.8,6.8,0.001,0.04,0.006,True,False,False,2021
+Mirs Bay,MM15,2021-05-24,1,29.5,7.6,33.3,3.7,5.7,0.001,0.03,0.004,True,False,False,2021
+Tolo Harbour and Channel,TM3,2021-06-03,1,28.2,7.6,32.4,3.3,4.9,0.001,0.05,0.004,True,False,False,2021
+Southern,SM9,2021-06-04,1,27.5,7.5,25.6,4.5,5.2,0.48,0.64,0.018,False,False,False,2021
+Western Buffer,WM2,2021-06-04,1,27.5,7.5,26.6,4.4,5.1,0.36,0.58,0.023,False,False,False,2021
+Eastern Buffer,EM1,2021-06-05,1,26.1,7.5,30.6,3.9,5.1,0.19,0.34,0.015,False,False,False,2021
+Eastern Buffer,EM2,2021-06-05,1,25.9,7.5,30.9,3.6,5.1,0.18,0.31,0.013,False,False,False,2021
+Junk Bay,JM4,2021-06-05,1,25.5,7.6,31.8,3.3,5.2,0.095,0.2,0.012,False,False,False,2021
+North Western,NM3,2021-06-07,1,27.8,7.7,21.4,5.0,5.4,0.58,0.75,0.008,False,False,False,2021
+Southern,SM6,2021-06-11,1,28.0,7.8,31.2,3.1,5.3,0.024,0.06,0.003,False,False,False,2021
+Deep Bay,DM3,2021-06-16,1,29.9,7.4,15.7,9.6,5.2,0.69,0.86,0.053,False,False,False,2021
+Victoria Harbour,VM1,2021-06-17,1,28.4,7.4,29.5,1.7,6.0,0.18,0.45,0.031,False,False,False,2021
+Victoria Harbour,VM2,2021-06-17,1,28.5,7.4,29.0,4.2,6.0,0.21,0.49,0.038,False,False,False,2021
+Victoria Harbour,VM4,2021-06-17,1,28.4,7.4,29.4,5.2,5.3,0.19,0.47,0.03,False,False,False,2021
+Victoria Harbour,VM5,2021-06-17,1,28.7,7.5,27.8,10.3,4.8,0.23,0.5,0.029,False,False,False,2021
+Port Shelter,PM7,2021-06-21,1,29.2,7.6,32.9,3.1,5.0,0.001,0.02,0.006,True,False,False,2021
+Mirs Bay,MM15,2021-06-24,1,26.0,7.6,33.5,2.7,4.4,0.003,0.03,0.006,False,False,False,2021
+Victoria Harbour,VM1,2021-07-02,1,27.2,7.2,28.4,4.0,5.3,0.3,0.51,0.02,False,False,False,2021
+Victoria Harbour,VM2,2021-07-02,1,26.9,7.2,29.1,3.7,5.0,0.27,0.44,0.016,False,False,False,2021
+Victoria Harbour,VM4,2021-07-02,1,27.3,7.2,27.5,3.3,4.9,0.34,0.54,0.02,False,False,False,2021
+Victoria Harbour,VM5,2021-07-02,1,27.4,7.3,27.2,3.9,5.2,0.34,0.54,0.018,False,False,False,2021
+Southern,SM9,2021-07-07,1,28.8,7.7,24.8,3.2,4.9,0.33,0.44,0.007,False,False,False,2021
+Western Buffer,WM2,2021-07-07,1,28.6,7.7,25.0,3.3,4.6,0.34,0.44,0.004,False,False,False,2021
+North Western,NM3,2021-07-08,1,28.9,7.5,17.1,6.3,4.6,0.92,1.05,0.013,False,False,False,2021
+Eastern Buffer,EM1,2021-07-09,1,27.2,7.5,29.4,8.7,4.6,0.23,0.36,0.001,False,False,True,2021
+Eastern Buffer,EM2,2021-07-09,1,26.6,7.4,30.3,3.5,4.4,0.22,0.35,0.001,False,False,True,2021
+Junk Bay,JM4,2021-07-09,1,27.8,7.5,29.6,2.9,4.6,0.13,0.21,0.02,False,False,False,2021
+Southern,SM6,2021-07-12,1,30.6,7.7,27.1,3.0,4.5,0.16,0.22,0.002,False,False,False,2021
+Deep Bay,DM3,2021-07-15,1,31.7,7.2,15.8,11.1,4.8,0.75,0.9,0.025,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-07-16,1,32.1,7.5,31.7,3.4,4.2,0.02,0.07,0.002,False,False,False,2021
+Port Shelter,PM7,2021-07-21,1,27.6,7.6,26.8,3.1,4.8,0.022,0.06,0.004,False,False,False,2021
+Mirs Bay,MM15,2021-07-22,1,29.0,7.5,31.5,2.6,5.2,0.006,0.04,0.001,False,False,True,2021
+Port Shelter,PM7,2021-08-09,1,28.1,7.5,30.8,4.1,5.1,0.009,0.04,0.001,False,False,True,2021
+Deep Bay,DM3,2021-08-11,1,29.9,7.1,18.2,8.6,5.0,0.63,1.1,0.089,False,False,False,2021
+Victoria Harbour,VM1,2021-08-12,1,25.3,7.3,32.4,4.5,5.9,0.12,0.26,0.004,False,False,False,2021
+Victoria Harbour,VM2,2021-08-12,1,25.9,7.3,31.9,4.9,4.9,0.12,0.28,0.004,False,False,False,2021
+Victoria Harbour,VM4,2021-08-12,1,25.5,7.3,32.1,4.9,5.0,0.13,0.3,0.01,False,False,False,2021
+Victoria Harbour,VM5,2021-08-12,1,26.5,7.2,31.4,4.9,4.9,0.13,0.32,0.002,False,False,False,2021
+Eastern Buffer,EM1,2021-08-13,1,24.7,7.3,32.9,3.7,4.9,0.08,0.16,0.003,False,False,False,2021
+Eastern Buffer,EM2,2021-08-13,1,24.8,7.3,33.0,3.5,4.9,0.059,0.11,0.004,False,False,False,2021
+Junk Bay,JM4,2021-08-13,1,24.8,7.3,32.8,3.8,4.9,0.1,0.18,0.011,False,False,False,2021
+Southern,SM6,2021-08-18,1,27.6,7.6,28.7,4.9,4.3,0.14,0.23,0.001,False,False,True,2021
+North Western,NM3,2021-08-19,1,29.4,7.4,21.1,3.7,4.7,0.6,0.77,0.001,False,False,True,2021
+Tolo Harbour and Channel,TM3,2021-08-20,1,30.4,7.6,29.8,4.2,4.2,0.001,0.02,0.001,True,False,True,2021
+Southern,SM9,2021-08-21,1,26.9,7.3,29.3,4.1,4.6,0.23,0.37,0.008,False,False,False,2021
+Western Buffer,WM2,2021-08-21,1,27.1,7.3,29.5,3.6,4.7,0.19,0.29,0.006,False,False,False,2021
+Mirs Bay,MM15,2021-08-23,1,27.6,7.5,33.4,3.0,5.4,0.001,0.03,0.005,True,False,False,2021
+Southern,SM9,2021-09-02,1,27.8,7.5,29.7,4.3,4.5,0.096,0.2,0.001,False,False,True,2021
+Western Buffer,WM2,2021-09-02,1,27.1,7.4,29.9,3.9,4.6,0.21,0.31,0.001,False,False,True,2021
+North Western,NM3,2021-09-03,1,29.4,7.3,22.9,3.7,4.7,1.3,1.42,0.021,False,False,False,2021
+Southern,SM6,2021-09-06,1,28.2,7.5,30.2,4.0,4.6,0.21,0.26,0.001,False,False,True,2021
+Victoria Harbour,VM1,2021-09-10,1,27.4,7.4,32.5,4.4,5.9,0.18,0.28,0.013,False,False,False,2021
+Victoria Harbour,VM2,2021-09-10,1,27.2,7.3,32.4,14.2,4.5,0.23,0.35,0.017,False,False,False,2021
+Victoria Harbour,VM4,2021-09-10,1,26.8,7.2,32.1,8.5,5.3,0.29,0.47,0.025,False,False,False,2021
+Victoria Harbour,VM5,2021-09-10,1,27.3,7.2,31.6,9.2,5.5,0.36,0.6,0.033,False,False,False,2021
+Deep Bay,DM3,2021-09-11,1,31.1,7.6,23.2,19.1,5.9,2.0,2.2,0.096,False,False,False,2021
+Port Shelter,PM7,2021-09-15,1,29.9,8.1,32.1,9.1,5.3,0.02,0.06,0.001,False,False,True,2021
+Tolo Harbour and Channel,TM3,2021-09-16,1,30.4,8.0,32.5,8.7,5.6,0.02,0.05,0.001,False,False,True,2021
+Eastern Buffer,EM1,2021-09-17,1,27.1,7.8,31.9,8.6,5.1,0.27,0.5,0.038,False,False,False,2021
+Junk Bay,JM4,2021-09-17,1,26.9,7.9,31.0,6.9,5.8,0.31,0.51,0.024,False,False,False,2021
+Eastern Buffer,EM2,2021-09-24,1,29.4,8.1,32.3,13.0,5.8,0.024,0.06,0.005,False,False,False,2021
+Mirs Bay,MM15,2021-09-29,1,30.1,8.2,32.8,7.5,5.2,0.068,0.1,0.006,False,False,False,2021
+Eastern Buffer,EM1,2021-10-07,1,29.0,7.9,32.7,17.4,5.5,0.04,0.09,0.008,False,False,False,2021
+Eastern Buffer,EM2,2021-10-07,1,29.0,7.9,32.7,7.5,5.4,0.033,0.1,0.009,False,False,False,2021
+Junk Bay,JM4,2021-10-07,1,29.0,7.9,32.7,8.3,5.5,0.084,0.16,0.009,False,False,False,2021
+Southern,SM9,2021-10-11,1,28.4,7.9,29.9,9.3,5.8,0.15,0.34,0.025,False,False,False,2021
+Western Buffer,WM2,2021-10-11,1,28.4,7.9,29.3,30.7,5.5,0.17,0.36,0.025,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-10-18,1,26.6,8.1,23.1,8.5,5.6,0.099,0.14,0.001,False,False,True,2021
+Port Shelter,PM7,2021-10-20,1,27.0,8.0,32.7,11.6,5.5,0.005,0.05,0.006,False,False,False,2021
+Southern,SM6,2021-10-21,1,27.5,8.0,33.1,5.5,5.4,0.021,0.08,0.013,False,False,False,2021
+Victoria Harbour,VM1,2021-10-23,1,26.5,7.8,32.6,8.5,5.3,0.001,0.09,0.006,True,False,False,2021
+Victoria Harbour,VM2,2021-10-23,1,26.6,7.9,32.6,11.2,5.9,0.033,0.13,0.008,False,False,False,2021
+Victoria Harbour,VM4,2021-10-23,1,26.5,7.9,32.6,9.5,5.5,0.003,0.1,0.006,False,False,False,2021
+Victoria Harbour,VM5,2021-10-23,1,26.7,7.9,32.4,12.0,5.8,0.047,0.2,0.005,False,False,False,2021
+North Western,NM3,2021-10-25,1,25.7,7.9,32.6,15.6,6.0,0.077,0.23,0.017,False,False,False,2021
+Deep Bay,DM3,2021-10-26,1,24.7,7.7,26.7,4.9,6.8,0.7,1.12,0.11,False,False,False,2021
+Mirs Bay,MM15,2021-10-27,1,25.9,8.0,33.1,12.7,6.3,0.012,0.06,0.007,False,False,False,2021
+Southern,SM6,2021-11-01,1,26.1,7.7,33.1,21.9,5.8,0.063,0.18,0.011,False,False,False,2021
+Deep Bay,DM3,2021-11-05,1,26.5,7.4,28.8,116.1,5.8,0.54,0.71,0.082,False,False,False,2021
+Southern,SM9,2021-11-08,1,25.8,7.5,31.9,10.3,6.0,0.17,0.34,0.024,False,False,False,2021
+Western Buffer,WM2,2021-11-08,1,26.0,7.6,32.9,7.5,5.7,0.083,0.24,0.016,False,False,False,2021
+Victoria Harbour,VM1,2021-11-10,1,25.2,7.5,32.8,6.1,5.8,0.1,0.23,0.015,False,False,False,2021
+Victoria Harbour,VM2,2021-11-10,1,25.3,7.5,32.8,6.9,5.7,0.12,0.29,0.017,False,False,False,2021
+Victoria Harbour,VM4,2021-11-10,1,25.4,7.5,32.7,8.7,6.0,0.12,0.3,0.018,False,False,False,2021
+Victoria Harbour,VM5,2021-11-10,1,25.4,7.5,32.7,9.0,5.7,0.11,0.31,0.018,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-11-11,1,24.2,7.6,30.9,7.2,5.9,0.023,0.11,0.004,False,False,False,2021
+Eastern Buffer,EM1,2021-11-12,1,25.0,7.6,32.8,7.8,5.9,0.15,0.26,0.007,False,False,False,2021
+Eastern Buffer,EM2,2021-11-12,1,24.8,7.6,32.9,9.1,5.7,0.12,0.23,0.016,False,False,False,2021
+Junk Bay,JM4,2021-11-12,1,24.8,7.6,32.9,11.0,6.1,0.12,0.23,0.013,False,False,False,2021
+North Western,NM3,2021-11-15,1,23.9,7.6,32.2,9.1,5.7,0.18,0.32,0.018,False,False,False,2021
+Port Shelter,PM7,2021-11-17,1,23.8,7.6,33.3,12.2,6.1,0.006,0.04,0.005,False,False,False,2021
+Mirs Bay,MM15,2021-11-25,1,23.0,7.6,33.6,9.2,6.1,0.01,0.05,0.009,False,False,False,2021
+North Western,NM3,2021-12-03,1,21.5,7.6,33.5,183.9,6.3,0.063,0.21,0.016,False,False,False,2021
+Deep Bay,DM3,2021-12-04,1,19.1,8.0,30.2,8.7,9.8,0.069,0.15,0.006,False,False,False,2021
+Southern,SM9,2021-12-08,1,21.6,7.6,33.5,9.4,5.1,0.085,0.26,0.017,False,False,False,2021
+Western Buffer,WM2,2021-12-08,1,21.7,7.6,33.6,11.7,5.2,0.079,0.26,0.007,False,False,False,2021
+Eastern Buffer,EM1,2021-12-11,1,21.4,7.7,33.7,6.5,6.1,0.074,0.15,0.015,False,False,False,2021
+Eastern Buffer,EM2,2021-12-11,1,21.4,7.7,33.7,7.6,6.2,0.068,0.14,0.015,False,False,False,2021
+Junk Bay,JM4,2021-12-11,1,21.5,7.6,33.6,26.9,6.4,0.095,0.19,0.018,False,False,False,2021
+Port Shelter,PM7,2021-12-13,1,20.6,7.5,33.7,6.2,6.1,0.008,0.03,0.007,False,False,False,2021
+Tolo Harbour and Channel,TM3,2021-12-15,1,21.8,7.7,32.6,7.7,5.9,0.012,0.06,0.006,False,False,False,2021
+Mirs Bay,MM15,2021-12-16,1,21.9,7.7,34.1,7.2,5.9,0.001,0.03,0.006,True,False,False,2021
+Southern,SM6,2021-12-17,1,21.5,7.7,33.8,7.6,6.9,0.001,0.04,0.005,True,False,False,2021
+Victoria Harbour,VM1,2021-12-23,1,20.5,6.8,33.5,10.4,6.1,0.079,0.17,0.019,False,False,False,2021
+Victoria Harbour,VM2,2021-12-23,1,20.4,7.5,33.6,9.5,6.1,0.069,0.15,0.02,False,False,False,2021
+Victoria Harbour,VM4,2021-12-23,1,20.4,7.6,33.6,9.1,6.1,0.066,0.15,0.018,False,False,False,2021
+Victoria Harbour,VM5,2021-12-23,1,20.2,7.6,33.3,17.0,5.3,0.087,0.23,0.023,False,False,False,2021

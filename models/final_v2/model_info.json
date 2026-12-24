@@ -1,0 +1,92 @@
+{
+    "algorithm": "CatBoostRegressor",
+    "target_transformation": "log1p",
+    "features": [
+        "temperature",
+        "ph",
+        "salinity",
+        "turbidity",
+        "do_mg_l",
+        "month_sin",
+        "month_cos",
+        "temperature_salinity",
+        "do_temperature",
+        "log_turbidity",
+        "station"
+    ],
+    "targets": [
+        "nitrate",
+        "tin",
+        "orthophosphate"
+    ],
+    "unit": "mg/L",
+    "stations": [
+        "DM3",
+        "EM1",
+        "EM2",
+        "JM4",
+        "MM15",
+        "NM3",
+        "PM7",
+        "SM6",
+        "SM9",
+        "TM3",
+        "VM1",
+        "VM2",
+        "VM4",
+        "VM5",
+        "WM2"
+    ],
+    "versions": {
+        "catboost": "1.2.10",
+        "scikit-learn": "1.10.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "joblib": "1.6.0"
+    },
+    "models": {
+        "nitrate": {
+            "file": "nitrate.joblib",
+            "parameters": {
+                "iterations": 150,
+                "depth": 4,
+                "learning_rate": 0.05
+            },
+            "training_start": "1995-01-04",
+            "training_end": "2023-12-17",
+            "training_observations": 5124,
+            "test_r2": 0.8351778605032661,
+            "test_rmse": 0.10154265178589152
+        },
+        "tin": {
+            "file": "tin.joblib",
+            "parameters": {
+                "iterations": 150,
+                "depth": 6,
+                "learning_rate": 0.02,
+                "l2_leaf_reg": 1,
+                "random_strength": 0.5
+            },
+            "training_start": "2015-01-02",
+            "training_end": "2023-12-17",
+            "training_observations": 1607,
+            "test_r2": 0.8060091527421853,
+            "test_rmse": 0.12678376912729214
+        },
+        "orthophosphate": {
+            "file": "orthophosphate.joblib",
+            "parameters": {
+                "iterations": 100,
+                "depth": 6,
+                "learning_rate": 0.03,
+                "l2_leaf_reg": 5,
+                "random_strength": 1
+            },
+            "training_start": "2015-01-02",
+            "training_end": "2023-12-17",
+            "training_observations": 1607,
+            "test_r2": 0.5818539167643639,
+            "test_rmse": 0.010763975519771684
+        }
+    }
+}

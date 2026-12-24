@@ -1,0 +1,4 @@
+target,scenario,cv_rmse,mae,rmse,r2,model_size_kb,best_params
+nitrate,full,0.09647474869312926,0.05898379168824819,0.09507421371452103,0.7931813291841056,125.201171875,"{'regressor__random_strength': 0.5, 'regressor__learning_rate': 0.1, 'regressor__l2_leaf_reg': 3, 'regressor__iterations': 200, 'regressor__depth': 5}"
+tin,recent,0.1274275352009913,0.08097324829987983,0.11754432598868185,0.7854577742867279,172.462890625,"{'regressor__random_strength': 0.5, 'regressor__learning_rate': 0.02, 'regressor__l2_leaf_reg': 1, 'regressor__iterations': 150, 'regressor__depth': 6}"
+orthophosphate,recent,0.010184983975523233,0.008645265818399686,0.012296014488492478,0.4485368883444496,114.65234375,"{'regressor__random_strength': 1, 'regressor__learning_rate': 0.03, 'regressor__l2_leaf_reg': 5, 'regressor__iterations': 100, 'regressor__depth': 6}"
