@@ -1,0 +1,7 @@
+FROM python:3.13-slim
+WORKDIR /app
+RUN pip install --no-cache-dir paho-mqtt==2.2.0
+COPY simulator/ simulator/
+COPY data-ai-delivery-v2/data/hk_demo.csv data/
+ENV PYTHONUNBUFFERED=1
+ENTRYPOINT ["python", "simulator/publisher.py"]

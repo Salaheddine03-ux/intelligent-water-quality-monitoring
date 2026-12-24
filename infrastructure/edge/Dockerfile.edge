@@ -1,0 +1,10 @@
+FROM python:3.13-slim
+WORKDIR /app
+COPY data-ai-delivery-v2/requirements-inference.txt ai/
+RUN pip install --no-cache-dir paho-mqtt==2.2.0 -r ai/requirements-inference.txt
+# Data & AI team package (git submodule, not modified)
+COPY data-ai-delivery-v2/inference.py data-ai-delivery-v2/feature_engineering.py ai/
+COPY data-ai-delivery-v2/models/ ai/models/
+COPY edge/ edge/
+ENV PYTHONUNBUFFERED=1
+CMD ["python", "-m", "edge.service"]
