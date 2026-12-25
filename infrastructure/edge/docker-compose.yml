@@ -1,0 +1,54 @@
+# Own project name, so Docker never mixes these containers/images with another "edge" folder
+name: wq-edge
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+    ports: ["1883:1883"]
+    mem_limit: 128m
+    cpus: 0.25
+    restart: unless-stopped
+
+  edge-service:
+    build: { context: ../.., dockerfile: infrastructure/edge/Dockerfile.edge }
+    environment:
+      MQTT_HOST: mosquitto
+      PROCESSING_MODE: ${PROCESSING_MODE:-EDGE}   # CLOUD | EDGE | HYBRID
+      EDGE_SITE: ${EDGE_SITE:-A}                  # A | B | ALL
+      CLOUD_URL: ${CLOUD_URL:-}                   # empty = send to MQTT topic water/cloud/outbox
+    volumes: ["./results:/app/results"]           # edge_metrics.csv is written here
+    depends_on: [mosquitto]
+    mem_limit: 512m
+    cpus: 1.0
+    restart: unless-stopped
+
+  simulator:
+    build: { context: ../.., dockerfile: infrastructure/edge/Dockerfile.simulator }
+    environment:
+      MQTT_HOST: mosquitto
+      EDGE_SITE: ${EDGE_SITE:-A}
+      SIM_RATE: ${SIM_RATE:-5}                    # messages per second
+    profiles: ["sim"]
+
+  node-exporter:
+    image: prom/node-exporter:latest
+    command: ["--path.rootfs=/host"]
+    pid: host
+    volumes: ["/:/host:ro,rslave"]
+    ports: ["9100:9100"]
+    restart: unless-stopped
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:v0.49.1
+    privileged: true
+    devices: ["/dev/kmsg"]
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+      - /dev/disk/:/dev/disk:ro
+    ports: ["8081:8080"]
+    restart: unless-stopped
